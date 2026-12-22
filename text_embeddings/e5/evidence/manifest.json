@@ -1,0 +1,1875 @@
+{
+  "scope": "all",
+  "source": {
+    "assignments_sha256": "38524d8f0cbe9f88f4dc709758fb415e953be13a56c4d0f6462f0c498566c9e9",
+    "cohort_sha256": {
+      "All_Beauty": "eb1bd0ee4ae579a2754a342ecee10f014b9285ff0624c264768f2eb7f3ebf32e",
+      "Appliances": "8f77b284a80de33d35e9bc028619e23178d06444a292b5d5f09c1c9e0d4cbc2b",
+      "Beauty_and_Personal_Care": "74282b91983f21c0affc4d491a2b12d086537a26679f66fedb5581f5324a60df",
+      "Electronics": "8892deae119a9d62db838d20505d15390a1b772d28609914e6b2737c59e56518"
+    },
+    "preparation_sha256": {
+      "features.py": "0ccd80d0e4cfe29f6afac44ebd2dfd0f54b57305cba533f771bd6f060d691eb5",
+      "feature_representation/contracts.py": "6a18a8c9ea136ea235b6e42a7cfe438e8b686ff515fe5c5237241699167ca9c9",
+      "feature_representation/semantic.py": "1de1ed3cb14d97e2407836786ca39687904cf3af13a44271585a944d5674c44e"
+    },
+    "script_sha256": "0bd4ecdfd36c54c9bb7e4711e83dec16551c7adb7cd61c638bb19f59b883c93f"
+  },
+  "encoder": {
+    "model_id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "model_files_hash": "ed4729c272235ccebd8d7c887b2a97d203cf2835dae956e59fe203c58faf9950",
+    "license": "mit",
+    "model_file_bytes": 493292828,
+    "prefix": "query: ",
+    "trust_remote_code": false,
+    "local_files_only": true,
+    "normalization": true,
+    "device_requested": "cpu",
+    "stub": false,
+    "dimension": 384,
+    "max_seq_length": 512,
+    "device_actual": "cpu",
+    "tokenizer_class": "XLMRobertaTokenizerFast",
+    "versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "joblib": "1.6.0",
+      "matplotlib": null,
+      "psutil": null,
+      "filelock": "4.6.1",
+      "torch": "2.8.0",
+      "sentence-transformers": "5.1.2",
+      "transformers": "4.57.1",
+      "huggingface-hub": "0.36.0"
+    }
+  },
+  "dimension": 384,
+  "input": "early title and body per review",
+  "seed": 42,
+  "frozen": true,
+  "aggregation": "mean of observed review embeddings, then L2; zero if all texts empty",
+  "long_text": "exact token chunks with token-count weighting",
+  "dtype": "float32",
+  "batch_reviews": 12,
+  "shard_size": 2048,
+  "pilot_products_per_category": 0,
+  "cpu_threads": 4,
+  "status": "complete",
+  "rows": 517707,
+  "files": [
+    {
+      "file": "All_Beauty-0000.npz",
+      "category": "All_Beauty",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "03e8fc00978f5ba6d11a3b8ec52407ad4ccd5a46fd025b2aec959bf6880115f8"
+    },
+    {
+      "file": "All_Beauty-0001.npz",
+      "category": "All_Beauty",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "2eab2563d853f5c4071102b9839efeecdaa7b6cb92663409b5061f82e62547b3"
+    },
+    {
+      "file": "All_Beauty-0002.npz",
+      "category": "All_Beauty",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "134f39db27e0d9d043e73838349c63be892d03caf3704779321b096517dd88cd"
+    },
+    {
+      "file": "All_Beauty-0003.npz",
+      "category": "All_Beauty",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "45c245d9d9c479cf6ff5aafe28ce7e51109c1d53ef894e53702cd9bae42ae3dc"
+    },
+    {
+      "file": "All_Beauty-0004.npz",
+      "category": "All_Beauty",
+      "rows": 178,
+      "empty_text_rows": 0,
+      "sha256": "4e0874692e57381f21565513a952b1a081aebe697dc2222b48f22bcfd97f92fb"
+    },
+    {
+      "file": "Appliances-0000.npz",
+      "category": "Appliances",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "593f455da7e7fe35bb2b0b62d0afb0fa79aa1a91a362452ebc201c67d9ec5119"
+    },
+    {
+      "file": "Appliances-0001.npz",
+      "category": "Appliances",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "5ef5031f372f22093c8486292df219298df1343cdf3aa30e3f75957801e2505b"
+    },
+    {
+      "file": "Appliances-0002.npz",
+      "category": "Appliances",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4fa590ca5fcb4ff8408beb142728c40faf637486d0b1d890af84dc1771b28b89"
+    },
+    {
+      "file": "Appliances-0003.npz",
+      "category": "Appliances",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "cfbdface14725a14bd0edfa5d0bb634fc54a96abd0fda9a1836e93e0562b1f56"
+    },
+    {
+      "file": "Appliances-0004.npz",
+      "category": "Appliances",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8cc1527ee0d780d026f1a2cbdc33d14918c6b2926254c50b2cafb1ff504f6df6"
+    },
+    {
+      "file": "Appliances-0005.npz",
+      "category": "Appliances",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c223f3fdcc082f7f3d8c4062086799c0cc5c2bb1669a502d1b78e328c3f05ccd"
+    },
+    {
+      "file": "Appliances-0006.npz",
+      "category": "Appliances",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4200192b4a3f6628500210dd689df2e539b1034b2360157597c462761f6dd156"
+    },
+    {
+      "file": "Appliances-0007.npz",
+      "category": "Appliances",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "50eed7450c03a72b5ac72a13f3691db2a86c7ac88487882bb725b26e397201af"
+    },
+    {
+      "file": "Appliances-0008.npz",
+      "category": "Appliances",
+      "rows": 1495,
+      "empty_text_rows": 0,
+      "sha256": "23f660e69c65e555fcc868c5ff8fea8e061616aa5e58c7901be2a46d8d4346b1"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0000.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4a2f2de0be6baf293f55e1675f2eade611dae90a7a6f5fa64e39fdd0ff243b0a"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0001.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b9f0e66b34196911b250bc8cdd8411f13115072190a70c2fe47899e75cf5738f"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0002.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "0273c3241c4154b3eff92a8f88ad29ad9cfacd0e9618629356c3ccadf9a9e3c3"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0003.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "a79ebcbd3e307f3ae80100f6bfda530760d1aab9a80316f3127e0a386995f261"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0004.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7eaa2009056522bdfcc84b6f08175518c301240305456ebb55ad7caa1affe57f"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0005.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7417c254203f24a5a8bf130b27487b65d6a411726e93d46a634f6f3c1df437b8"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0006.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f5656822d307aaef32cca93f5d9d88f4db81290b9ce3cc06112ca45d53cf48ce"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0007.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8ae991297a5a57058a70a2885ce81f83c140b36087029791dcdc1a13c8d1f361"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0008.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f2a07485981c0d29eabd3b0ea8d0e28ff6ea9d96a50bdb0f988e5ce9c3b016ca"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0009.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "af34a36c03e26d1bc2089c3da3afd616661d3c9ee79940877712fb168d7796bc"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0010.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "fea6261967f7889d91788ebb03af3df0c4b3da3e1874c5ac545e510a4ca772ea"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0011.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "385c25d52a7bfc0201a2ebd3bc1b3c817a80f2f8b546042a1a48172940475f40"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0012.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1c9dd597f13b0064793d6ec5b413dace31e7745557ae72b928937e70d5286e96"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0013.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4bc1aa6a7b511c2567de1e54a864319d435f54918ca9e78593d93412e00e99ea"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0014.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9705e138e9dbc958cab74c21fd5ad4b79286370e22225f2d303061e9ff2c4fc3"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0015.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9edd732ecc8c8020bcc2c676b08d9fa49fccd5f4ab0126b352af3b3eabeeeb89"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0016.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "96bb01963d40ed015c2f4b77c21ebb1116a804314dbf6a2d85a1bf8f77df1df3"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0017.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "ca6def5e8379c6a67ee8a518604efc0efb939b637d3046ccb3e5d259a83d32c1"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0018.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1d25b1ab17cea4683811fe4bc1fcd70b4c85d0c82bb42d33022462530eb01997"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0019.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "19706a573092355c1c6ca94db66fa96799db33fc83863509f77465b9780b2c83"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0020.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "ef1a6b482f118a66b5b402440772d42dedaf47747740476f10b938c68973200e"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0021.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "09a8f7e8ef5d9d693400d2dec584399e662dfe7bec71830b9af5f5879d98db2f"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0022.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "e1b209047a866374af58fb245cb413d8404bd9e91beb7a0b87d243969ef43b7c"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0023.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "fa7a7137c576669f010347eba950444f4c54ad8cfdc6b39dc536fd63f911df4c"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0024.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7c451bd392af1fb81d0e140f34fab50ed6f51e234381e41ccbddea526e762173"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0025.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "566b8d3fe93e6513213e5bfb12f75ef878234df48a0e5f4d6989360cd03a33ef"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0026.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "2212db6abd1ba3294fab50dee39fc5b944f0f9048055a803860eda2b5844ab6e"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0027.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "31d49625d400dc9fcb75ba3cfcc26fa98c3d93d072cfdfe4255aa6be931be9b7"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0028.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "eb4bc66f41e35cdc5e68abaca885b466788d128f257d71587842843e5b183f9e"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0029.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "36536eb6dfbaefa0c52f7427e1cf79a18ca13d4c67c75ed31704a310417c4d8d"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0030.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7f0032fe13245d89c8959dbd34a0ef8cf1122f11b3af22c3a1dcc82bbb4fdb39"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0031.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "71483e0ac30559ee8db6277cb340c5e15333cb97e598e4d817f4b3b302aa3eab"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0032.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "ae5dbf3938366b1b6886b4178fe46e0f69386334b6e52f9669ca3086bae1d5e8"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0033.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "e9b2539eda7b55092bc70fc2f8baf5022fcb64be2080ae8f13ed8e403db8bf20"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0034.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8269376ffc727c8adeefd275d7c1d87d3596a163588ccdf14a0a513cd90630bd"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0035.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b98e7a5b2e529dafaaa291d31a577ac563c4cfc2c116583763086d731a60df14"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0036.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c6822cc5cb1494c13a9dc74dfe1935db5c4d96a0eac48bbf682d998dd6672ba4"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0037.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c0a8f5411f0cd0b657bb2b639197f78acd9258122ba7b884c02e160ca8141448"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0038.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "fbb7e47a3113feb989ed2fec0e25d597ab440f2675d78436a301dfe9db9978a3"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0039.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "021991735832fbb14387ae3d37f647c725effa673576cd1999b868a22d004b86"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0040.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "222be1e8b9e72be3d2e4526e1dfa012a5a2e48ad44f3d8f836c763c7b5cb61a4"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0041.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c4e46e1489da6f3b34f0ae67106114875802c9a299307b54c21b9ed53615c5be"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0042.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c8e53a7be6dc5ffe4ad07b38ce69c577f883b19269f57cded68e615a1522786b"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0043.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "235afc5354ba7350bae894b119753d3a06d6793c09f1e3620ca7c02c1db0e124"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0044.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9a2144d15c56c98c45eca34ef6d82724b8d2392a18d138cfff7376a9c205d13e"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0045.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "108e7b0ac0bebbab0f6853311b1d4f5368fb3990ba4503f4b05921111f187d60"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0046.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "28884ff6b22165e8ac8ceb51ee74c651b9e273574deaa81dd785ac76e93f7e97"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0047.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "753a19e232912f6f881fbd91d20e01db6e8ce56d512e61a945e0a4ba4a6ddeaf"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0048.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7cef50f56528023f566d7a7fa4da59a3b3d4f8c2181a36d8a9bccab53bdfd42e"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0049.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "30b31cd06fb73870372f79923e8fe1553a8706d77b402a25514b93809cc8e2cb"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0050.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "d258880ab3ce67d44ddba040434aaf34fd4351087f4dcb78477876da1102c39a"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0051.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "0c434ee13748fe4a95d689b3bf5544e3cf42943e57a1676195bec4b76afe17fb"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0052.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "649c9ca613da96671862a67ccb9ab9f7b2ebafa1d3765eefb878fc56f1fe5096"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0053.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "5901b469b7d65cf14bf770ef1c9409a9e057275609266e1545714f0a646efd01"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0054.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "e681743bc1fd331a6308a36344882908029d9a4cd85dbd8f1ddd98a2e805b62f"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0055.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b5039ad97b3798c9b813874b9829ad5062cd70a586ed6dc2510feb61b31976a0"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0056.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7d34c68e040c4cc8879af42da54e97f2c4f51e10b4d90bda6071d9cc1b0d4464"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0057.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "610c3b20bba47a5437e5590e78c66b491e254f00a71bd0d8fb421a883c086ede"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0058.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b727bf4cbe5f43e9390ae0336668a7a094f9f5f16a480b16151678c94474e16f"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0059.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c11befc32d0cacdc96bf27050af89cc076acfe48a564146c0d5b70601a1ee914"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0060.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "0d9a9b82faa625768f9ca26198d264fa81e706ecfcac83c0ae3b3dfe4a9bdbbc"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0061.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c300e7ec167c2a7f724b39e2512f43909e6ed5fcadb5ffb4716d8a0de30f7015"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0062.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "da18daa301d2ef276ffed5b655bc7bf91054b7f515c4d2855114b6815ca421ba"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0063.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "bb64c883dcd768b89aa09409f445348af4d9fa6abc9ddbe5ad06f2e062ab779f"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0064.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "32381187d043687e9d3b50ab1890cb740e2ae138c12a8cd2a3f2f9989247539e"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0065.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b0e67bb8b866fc8d87ff886669cdc53441ba3b6d95636912d4ce2a3a7bf0da4b"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0066.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9bb2d85b51515f9857d7f158c3c2ca9fb138ad012b0ca45923c7058eb709a6ec"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0067.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "e7d70969f06e45d4e520a96ec7794a3976b9dce3c417c97868bf3f753d4e2345"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0068.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1cd26000c6ab1bcb592115842d8d0811a44dc165c207a29628e629ea14cd8995"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0069.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9aad13bd983be39da5776ec59265b936bfd2d768f8dc221043ce83629ff65a84"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0070.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "2dc62be9cfa954fb66024a44a2df0e59b3b6083d2578c1105c6616b33d2f8ea4"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0071.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3ea8d7512d1eb5c0a459b97dd95a48e720ab993cade9ba3ba7e804f92e4a39ed"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0072.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "2b4713b517d6408b55f02798f1b917e5ae33582c5f7708ad4c332e16f19bb396"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0073.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "bfa1a8667d93872489ce312c64a1b290abd1b89d5bfd8ecca04f7c997b84ce4f"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0074.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8f248119d2e0b5f4410cfc48db6c7b4b73d0328b2cc7bb7f97081f52874e05a5"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0075.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8d68d9f9067f7f1381275a9017978a7acd8d6962c6a122247fa98508db1da080"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0076.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "fcff07ceb26874ee87279f0da35b77b6cfbbe54a90012a96d34f8799acc1182a"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0077.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "e96e485aa9442edca3fbfa9f17ba499e741ece040575dbc8a8dcd26aa5851dc8"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0078.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "49748082d4225f7650c7463bcae006ba4612222298167166a29ddcf0058ec035"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0079.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7e5feb5605a331c63fe74daa7db6e5ede505662da4ff632e1f739711176387d1"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0080.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "355b5f804171ab21e859d2c3573220ca4bbc32fa3973a0b6c9f35b9ee6fbe50d"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0081.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "081dfa4522cfff50101601dffd417510dcd51bb7604ee636a091fdb6ef727bf9"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0082.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "fae34da3c07cd5b66e75d555f6d0cbdd1ab02321f3d5abc829af3254679a6419"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0083.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "016a6d031cefcf2341d58e58ed0ba48099c246ddddf1d8e30fa062eef7f0f63d"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0084.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "baad3593db548e64996822532af5a73c638cca61cb06a1976ee7046945b09dec"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0085.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1550cfc917501a9f64240de8aadb159c53ea9b5e263ed257ab97e1727a9f51f5"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0086.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "879336eb4568932e9776bee9f0975cfac6cd5c45e5f08612f38c44d1cb2d0e02"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0087.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7924e84b7ef970c04911fc2c003e299b7eda9341cf04fe8ea9d39626a456cbc1"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0088.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "432e13bbaf8786f80bbb75a7f7872dc404742870ff34cb4b1e0c67ea2edc4b5a"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0089.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9f3f12b9aa3c881d06d339cc72dcf838890610cb2abca66ab0892db2b0890dce"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0090.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "99fd09d8742fc6e6a67c7f2b9df9a640c8f654e46b449b8ff708dc2b26afaefe"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0091.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1a825139ad0e01800dc4a045e72d8b83557a26cbe1c998e407544d9fcd6e5228"
+    },
+    {
+      "file": "Beauty_and_Personal_Care-0092.npz",
+      "category": "Beauty_and_Personal_Care",
+      "rows": 845,
+      "empty_text_rows": 0,
+      "sha256": "af8b153a3969a30c7355f19845cd634713f603e3ec84ee22db69e12b257417ab"
+    },
+    {
+      "file": "Electronics-0000.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3716c75937624617e978d8317c4417603540ab7e5bab0e8a6e578f1ba7005796"
+    },
+    {
+      "file": "Electronics-0001.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "cbcd4b86ff6642b894962bf061d026bc97174f603ead51c0dca52e73ef2c971f"
+    },
+    {
+      "file": "Electronics-0002.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9704bfd9c2abc07bafc990ee1a16e4d6c389744278846b09b158dbf38c06e807"
+    },
+    {
+      "file": "Electronics-0003.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "56fdc35bb027bd3d8634d911b5970e1054be0cac342766a43cdc647102f3c43c"
+    },
+    {
+      "file": "Electronics-0004.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "28a310bb8f356faedb8abb7f5b2fc05fcab2cb527676511ea7ac3676cce243e2"
+    },
+    {
+      "file": "Electronics-0005.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "ed21db3e9eae339a074888db50121ea0848013db8b8e5a271ca1d37d2b2c6299"
+    },
+    {
+      "file": "Electronics-0006.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3e7e0582019856421297541cc01bdf6ffa820c66d1cc8f0f760093a93e3c7065"
+    },
+    {
+      "file": "Electronics-0007.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "da2177096420af2122d5dd94097f0e049664f6bd73f060f2fe402c33d0e24d8b"
+    },
+    {
+      "file": "Electronics-0008.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "21dd6940974d09855265495d4dc7bc5e029965164cfbe4de618314d95a26c9ff"
+    },
+    {
+      "file": "Electronics-0009.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "2d33c543026cdf27df411e7b5c817744af2dd89c6f33718fe89646a7cea18e1d"
+    },
+    {
+      "file": "Electronics-0010.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "d5473871c5b27cfa3bb6faf5f0f698282c250680ad0ae71c539d4196f05a14de"
+    },
+    {
+      "file": "Electronics-0011.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "fe8e16c764110a26863d6ba97ac369d140be148df0b5436f1074f381e061bdcf"
+    },
+    {
+      "file": "Electronics-0012.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "217ed6e540f32352c610a9a5b9fc6c21e7fa076ad36e7fa3c9f11ce8d8aff3fe"
+    },
+    {
+      "file": "Electronics-0013.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "5a7469e91d455fb94f96fd583705044bcf6b9a41cc50048e607654bd5906f4a7"
+    },
+    {
+      "file": "Electronics-0014.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "a93ce67daa4e1fa8dc74c3624cea57866d44b1d5e0380deba0313c4870c94f63"
+    },
+    {
+      "file": "Electronics-0015.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9e0fd9fa1420d2072ccdb9df804e7709aa304405db007fd5e2d3a4652d62c438"
+    },
+    {
+      "file": "Electronics-0016.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f55979fa0609412bd4fe488f63e55be7c2e4e8d346976e60138eb2ce5012bf92"
+    },
+    {
+      "file": "Electronics-0017.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "94946156af6ec0ec0dd998317fc878083832d83a9d30fc03c165414120579ebe"
+    },
+    {
+      "file": "Electronics-0018.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4bc505e121868ee1e2d339648b1ec7881a97e0d6a9c17a8e22eac432c629ea79"
+    },
+    {
+      "file": "Electronics-0019.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b72ea24d750dbf6ea94b1eced7d41c49f70c806dac0f56a800b75a438588569a"
+    },
+    {
+      "file": "Electronics-0020.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "fd528a0387cfb0a43fca69b1580b71e0619358b62c132c44d279f7c9f87c4b7c"
+    },
+    {
+      "file": "Electronics-0021.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "efb4c166df14d0032c23c70fb10cdc75e0e4f1da248a24a2ce10d85722b22c50"
+    },
+    {
+      "file": "Electronics-0022.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "5fc35dbc592f84b41a7cc72b2a564708f39c6532553eed9c2337bb25a89053e7"
+    },
+    {
+      "file": "Electronics-0023.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "6309a3985d497ab60f10d106ae6c79b4a2a5224436f5c2add6ae0cca68846781"
+    },
+    {
+      "file": "Electronics-0024.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "01bef0f9ff0847e13fb43c5dde4a70e52cc55cd1e30db28a36db3c51f730b521"
+    },
+    {
+      "file": "Electronics-0025.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3ce8af4cf10d24258b6fc4461bb1116e19a2e0f7a7bdf0b0d6b0fc7bacca87f3"
+    },
+    {
+      "file": "Electronics-0026.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b73c67faf54d2108eaabe04fd640fcf2eeb15cf1a30ae314f240ee82938f8f21"
+    },
+    {
+      "file": "Electronics-0027.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c0cd5c46fba5448513fd8fb8fe71ebcd35feff64074b223c147b187ae5da4563"
+    },
+    {
+      "file": "Electronics-0028.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3c0bb91b7106d3ee91cc404dfe67e80f6f55fe9a0fb39fffa33dda35db1e7cba"
+    },
+    {
+      "file": "Electronics-0029.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "92c7587426d4d641b6b64bf76161376dd7f48218d841295316a277959fc71093"
+    },
+    {
+      "file": "Electronics-0030.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "18c5b2f21780853aed5e5236656a89c34942882922dd361fcc1cd8e51b3d9aff"
+    },
+    {
+      "file": "Electronics-0031.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "aa7e14df1373ad5d4ae2f17120e409d60271f8c34535517edcdd25a4ec1262ec"
+    },
+    {
+      "file": "Electronics-0032.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "739891581b06871a4d44cca6361b772d9fca3afed4f96166335b1dde4d5b61bb"
+    },
+    {
+      "file": "Electronics-0033.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f70e41669ae31a8b87542e5c603c83f46cd10753c67b47b8f8244b6390d79762"
+    },
+    {
+      "file": "Electronics-0034.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "dfc7fd6a1e6e639e8715ea6ba1af8eb2f93beddd18195ca0f442af95c47c27e6"
+    },
+    {
+      "file": "Electronics-0035.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "6274e0cb56bc144956fd4b1281a53c3d13755149e94929152856bfd74067bfd5"
+    },
+    {
+      "file": "Electronics-0036.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f7a649f9250dd84ffd6cf734c524b55edced4e6d1668b8ca5c92fdf68ee305c7"
+    },
+    {
+      "file": "Electronics-0037.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8766ff76f60b2177d5d60677ea2389ab620d02ef6f18515b5043b2102a990766"
+    },
+    {
+      "file": "Electronics-0038.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "2fff1e642f1d536a4d1ecb68d7c75696cf9d3222da8b2053b897073844d7f69f"
+    },
+    {
+      "file": "Electronics-0039.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "5a42d2dfc79a8f5c1544a2c6376decf342e1970fb019594e9567b4618bd0c60f"
+    },
+    {
+      "file": "Electronics-0040.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "45560fc4203792ce7f2d7e02b33ce75b1530ab9719f85426140f3b581a71f6c3"
+    },
+    {
+      "file": "Electronics-0041.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "6a27d2ded4fa92f389847205c47b77b0be118e1ae74b79859d264596d0a56296"
+    },
+    {
+      "file": "Electronics-0042.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7a0b9601d97e8427aacb83564bf0fcd0a592cb20f16728bdc9ab9ad03e46e4e9"
+    },
+    {
+      "file": "Electronics-0043.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "a61f0bf77cadf6bfecc835624809bc51f1e8b8d4d69ffef74ec8c60864a70aac"
+    },
+    {
+      "file": "Electronics-0044.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "0abb5be6c93e1eab4306ad236e6562191a7933600d30ee4d695afb6acb2f1595"
+    },
+    {
+      "file": "Electronics-0045.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1b2948355d51b65f19ce9c71077a5755ba4b7b5237eaa4a361ecd7c28e6c59c9"
+    },
+    {
+      "file": "Electronics-0046.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "41abb607b4b9395095fd2128b6f7f25fcc9ae08c4a1bda7b1008e57a996ac031"
+    },
+    {
+      "file": "Electronics-0047.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "23ee8d6f188e138c81320b127420cac0abadd9f46f265f094c2b14df2d29991e"
+    },
+    {
+      "file": "Electronics-0048.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "94cc078ce944f176ae759a16f116ef663d138026b530a81386293677a0df945b"
+    },
+    {
+      "file": "Electronics-0049.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "14f7d2d4b8bfe4995cc1593ada0e1b3ae64e613fb182d13d34cba0dfc354201c"
+    },
+    {
+      "file": "Electronics-0050.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8a8a1d3e6c03102f2f005f0e2eb39c7511c981c9d460cd38944a73c1c6f885fe"
+    },
+    {
+      "file": "Electronics-0051.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f7f4548652031446ec38a2036a5c74e40fd8144aa08788c6461a47b78abc4a01"
+    },
+    {
+      "file": "Electronics-0052.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8b32bc394f63a533df3ddbeb4f2a0a9dfbbfef793403ea60d70d39ff51405a32"
+    },
+    {
+      "file": "Electronics-0053.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "5c953a48c7102351883ce41fcacd2d9952864ceb20b40c998a907ef237cc7f1f"
+    },
+    {
+      "file": "Electronics-0054.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "7b74ae4d021912e12174495a7596a536c4d63517fd21d7f7e6e4aa34a4fa6f2c"
+    },
+    {
+      "file": "Electronics-0055.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "658958441f2e563697c49165ef1a73a3cb8d83b5dc0c5f430d1044fffea5bdd0"
+    },
+    {
+      "file": "Electronics-0056.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "ceb6bf8884faaf44659a1ff4423dedb08806027f19ea2291b43a622a02e7f02e"
+    },
+    {
+      "file": "Electronics-0057.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c50e4ffddca1cf1a5e89c7a598412eec9075013889a2860748c9abb8a0769673"
+    },
+    {
+      "file": "Electronics-0058.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "27506b1c3cd7167020c239224e7a3897055fec5f1e08b8a810c0b9e4bb3de99e"
+    },
+    {
+      "file": "Electronics-0059.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "508450958ad548ec8149f36a9855967617463431bd6274a36a663d16215d99cf"
+    },
+    {
+      "file": "Electronics-0060.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "caab8bf034a9aeb146097a637998e76c54ca50e32441d91a6bd97012046d2ace"
+    },
+    {
+      "file": "Electronics-0061.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "681a3f9abe39fd8ad31eabdfe5c724287976753c4db746687e668563bba8b3f9"
+    },
+    {
+      "file": "Electronics-0062.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "abff165351555ce5df6cec0cf2f4db8aa07b5c66ce2fa597db2df6b4d810da76"
+    },
+    {
+      "file": "Electronics-0063.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3fb038349c5ab2907300a01e508bcac5e844d6efd59c7e64231a8617dab0285a"
+    },
+    {
+      "file": "Electronics-0064.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b61466198f48f676f6cca00d0d242449b45d669cb637e7935b15fb564f67d527"
+    },
+    {
+      "file": "Electronics-0065.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8dfc771e2de5666cc4418be9243526a6482120b0d32c89b33f6abb221db9b8fa"
+    },
+    {
+      "file": "Electronics-0066.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4d54c830402f1b0b02a52a47b3fa778a2cd625c24211b4a3e26b8707274f93c8"
+    },
+    {
+      "file": "Electronics-0067.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b9295f009c51028216ea966e96f4eaeb9da80eb6f56af356638297b679208368"
+    },
+    {
+      "file": "Electronics-0068.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f8fd6e72cc709db231a06719faf8897d1bfe87aa6828bb3ad8b232fe8af7db21"
+    },
+    {
+      "file": "Electronics-0069.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "81e01bb7886fc62384a46058507f9d4ad62dc0a976c854861b83f7fdb6fcee7e"
+    },
+    {
+      "file": "Electronics-0070.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "51e5e126231f72ccbea707064f5e87036a423cce45c8af342da97fcfbfcad6df"
+    },
+    {
+      "file": "Electronics-0071.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f5c0ae8ebd94f690e8f7fbee4c183843910745a52ab9e72e3661577da8bea90b"
+    },
+    {
+      "file": "Electronics-0072.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "ac1cf859a69ffb1d3f08bca9e4ec73fb75ac3e44a58bf2e2303ebbcf2fb1f703"
+    },
+    {
+      "file": "Electronics-0073.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1b07cc305f24b3ab05d3c5e9bb6da1078dfba117f1f94dad0905949d4cec16cd"
+    },
+    {
+      "file": "Electronics-0074.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "6c2eedfd8add94b13bcfbfc2c3a30e8c9ed2c3741eb6ae5870b0864105b5cb71"
+    },
+    {
+      "file": "Electronics-0075.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "277202c56ce37fc57df09f336cf1221cadb20b96bbd4e2ddd5c6b346513ee18b"
+    },
+    {
+      "file": "Electronics-0076.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "efcf072b8ecdbf794110745eb23e3c6a0b9354f3b08802728244349a8ad9719b"
+    },
+    {
+      "file": "Electronics-0077.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "86310f6b1e77c6123ee6378ca8456dfda5b33d2f323e1740f06af5cf5b2d9391"
+    },
+    {
+      "file": "Electronics-0078.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1f1bcb3c5863b0dc3a050168ac04ccd64dd8c5e1d0a7e8fe78c3ab726afec790"
+    },
+    {
+      "file": "Electronics-0079.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "5a9b51aae8f95cd36b4310cfa8d809cb80fc014e0f2113afcb05887eaf9a0caf"
+    },
+    {
+      "file": "Electronics-0080.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "aed985eec1678f1d7a425964e20a8a2de54c9799d3cd3f0ee416f5b660f36330"
+    },
+    {
+      "file": "Electronics-0081.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1008b21acc736e03e3a04af447743d46d85e48a6747dfe53ad9a9d96e256af01"
+    },
+    {
+      "file": "Electronics-0082.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3a24a360439f56bd3fe69452b53b19f4500d3f9315ec9a9852e737980c23504f"
+    },
+    {
+      "file": "Electronics-0083.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "a64616cd43942e36ca26dcc93bf85e62fde87b9b90d7658dd11ccc64e0b70638"
+    },
+    {
+      "file": "Electronics-0084.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4f4cbb298a93f44a7661e2d61584d238340b089ab3ebf0b2d429793b3a17ec95"
+    },
+    {
+      "file": "Electronics-0085.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "0c087ccbd0ba69233c1e879c19fec51870b0e62d02e1462b393c4d1b38f003da"
+    },
+    {
+      "file": "Electronics-0086.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b27ed219405a49f937699bfe7219ac42a500157d6d8565fe0ec1058880061eb2"
+    },
+    {
+      "file": "Electronics-0087.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "bc6366c631be5dc4c6d0d6cf007b8893d2775af66178a59a70b1bf020c597c4a"
+    },
+    {
+      "file": "Electronics-0088.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3943e1256d7d6b2c205f5920216b558a7d11e52cd474140e17f6bf61297bde4b"
+    },
+    {
+      "file": "Electronics-0089.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b9d4dbbc0bb5c5858a1ae883d1ac3a6fb2b7f0324158c6854c757dcf474b89e6"
+    },
+    {
+      "file": "Electronics-0090.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "82464ca51619b7cdac31250622a12c074f00d0e4d68494dbac1ad0c1a2ad6358"
+    },
+    {
+      "file": "Electronics-0091.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "d5207075872ef9f27f4a12264380bc371920785998605da4cd5ac8e3445fe81e"
+    },
+    {
+      "file": "Electronics-0092.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9f01afe6ed30b96b8074b3ca0d7fa297b888c2267c7a3a2fd40632f7a2004d00"
+    },
+    {
+      "file": "Electronics-0093.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "d708b81c04d5b18cb9305c8eedd7cc3f7fae9b33bed3a2df11136de7a3c14686"
+    },
+    {
+      "file": "Electronics-0094.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c0d7d864465d4b90dcf3b08689b71c21862237114377b942635bb08fc5ba0bc4"
+    },
+    {
+      "file": "Electronics-0095.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "2502befa2be25bddda7da4d0918fe965913f3fb41a443525be957c2616944a3a"
+    },
+    {
+      "file": "Electronics-0096.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "866f101449261603337ade855b308a132252bbbef218518b16ca08b991e3878b"
+    },
+    {
+      "file": "Electronics-0097.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8488fddb03836a6339d96641273537b49bf3492af5a8dd0d655032d96ea13c80"
+    },
+    {
+      "file": "Electronics-0098.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "e30da9690885b376024d241c5e155aac6e2d4173d4add5a15cc8393b7307bb88"
+    },
+    {
+      "file": "Electronics-0099.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "2a430443b4115851817e3e21939609753172f014810d4b34c475e8b25d5c6491"
+    },
+    {
+      "file": "Electronics-0100.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f9a64b83f5195d171cbf4c29a431edca90bcbc5e61b2388bac2a0924e92e7c55"
+    },
+    {
+      "file": "Electronics-0101.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "26a0a558320fe21a6322cf1fae04105782e900bdd2543a713a0c4ca1bc42f1ad"
+    },
+    {
+      "file": "Electronics-0102.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8ba4c0d2f4106bfed9d00aeb16d4d805b1a25dd0ac89e8e14e5c51d84bcb433c"
+    },
+    {
+      "file": "Electronics-0103.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4c286b8d9731f6e51f94b4bcc1efe647d1a2d22a2a1cd71e45224a2122a71380"
+    },
+    {
+      "file": "Electronics-0104.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8c52ad510ae87d2710bb28af63570f13ebf36b2d8b3173a6b878511092e57d77"
+    },
+    {
+      "file": "Electronics-0105.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "09e976137590fee552876dbf45911e11ed5b7621a080094a8a4ecf91f149401f"
+    },
+    {
+      "file": "Electronics-0106.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f7b607b1dc0c7cedd4744500e037a8cfba12667f44749e4d9f8437ff3f11e22e"
+    },
+    {
+      "file": "Electronics-0107.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9f456acd3332dbcee2fdd414d683abf3e59b3b6fefa6025dbc1161e43fd0d748"
+    },
+    {
+      "file": "Electronics-0108.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "89b82bb0c6a39c5aace12eb6ffa2078bc75b0b0d1705432fc16a7045c2480999"
+    },
+    {
+      "file": "Electronics-0109.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "f8789423b9577599624949239c147cf41a534a00ab532e32841631fd8eeef931"
+    },
+    {
+      "file": "Electronics-0110.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "8246afaf2c18b8023e40c829fcb5881f68a432bf9d930d1262a52cc70346f024"
+    },
+    {
+      "file": "Electronics-0111.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "afdd402c83f66b93e267fcedc6c65a95b1ae68e062ac9cba1eca12c8d15b0693"
+    },
+    {
+      "file": "Electronics-0112.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "10fe8d224590806fc1b2091b647dc46d6e0e0493afd3754e562b2f33a6444e42"
+    },
+    {
+      "file": "Electronics-0113.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "d0b92b73c77cf6a875126099dc44a4b14767fb72b30a0163087ba6e5b605a565"
+    },
+    {
+      "file": "Electronics-0114.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "edaa9cd5fabacecfc86423037900f4a869fefa6e7d678fa520bed9748f3272c2"
+    },
+    {
+      "file": "Electronics-0115.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "a54d3e069c2af0e33c88df1f0eec9536898e19ffcbc71e0a7c5cda3d1e786c4e"
+    },
+    {
+      "file": "Electronics-0116.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "affab277e2c05e7f4ad6728b91cdec51447d0c879894368b49b1717c6afd219b"
+    },
+    {
+      "file": "Electronics-0117.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "efe5249b8da938752b6857a6944977f8325815b5b39f6ec28cd96cccbf58c715"
+    },
+    {
+      "file": "Electronics-0118.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "fabc98142ba7d4d2f8f2913ce36ba7d3b0e8ceb808da3cc1f8cf048c3f8b9435"
+    },
+    {
+      "file": "Electronics-0119.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "6868b8374a9dd1df01bfe7328916bc21f36ecde17758b4ab143a13d614025b09"
+    },
+    {
+      "file": "Electronics-0120.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c24daf8a6a6068b851c9d82abf84daf7967ab627f604f918e066643a6c846262"
+    },
+    {
+      "file": "Electronics-0121.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9e4991390cb915e316f774417ea2c2a54e314884f4cff4d3c9c0c8c97ccf8a7d"
+    },
+    {
+      "file": "Electronics-0122.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "6097ea8f2fbc0d385af6a8d94eb4ba43f0f3a228ba7439a480b88bf667ef7a36"
+    },
+    {
+      "file": "Electronics-0123.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "268d61215137b4043247f8d7d6c3c1a839f14080c56f8094d43a5be41ef9d6b2"
+    },
+    {
+      "file": "Electronics-0124.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "e21433fe3480fe523fd9d889298442f88c0e42c73e19f42dbb95d88842a2ef6a"
+    },
+    {
+      "file": "Electronics-0125.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "23c9c749db8a77d2b37b737dd694a4958e12388bb86e00f94b5355999e4b1038"
+    },
+    {
+      "file": "Electronics-0126.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1d3b133c15a18781e8db666ae0377452aa48a9811681e86340df044614cc5d38"
+    },
+    {
+      "file": "Electronics-0127.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "0c1ece0fcba6999e5e434a8a988eda5a59eee2b8d150d97f0919bd9c91fc4082"
+    },
+    {
+      "file": "Electronics-0128.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c31a2a9e50a8c6bf80de29941afe0e122fb5db81a8683ea18c79df62ee53fd07"
+    },
+    {
+      "file": "Electronics-0129.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b138960b82398df5b996d2d6511c9e53818f793caef700ad50279720ad071fa3"
+    },
+    {
+      "file": "Electronics-0130.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "3fda3b84cbaf7f319c5e98fd6eabca222e765ddf94d73e3ee74230c7285c775d"
+    },
+    {
+      "file": "Electronics-0131.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "27e082da38493ede3036bd88704af03b57a911d54380c1d4e5c4705e77b5c2fb"
+    },
+    {
+      "file": "Electronics-0132.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c34df8bf9bff7a8eda98bd5948b863b400edc521e7b447f72fed58fd0ebd5ed5"
+    },
+    {
+      "file": "Electronics-0133.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "6926faa3618bc283103df5e9a7d74d57e7cd20bbbc33df9c39f7c0700bec390e"
+    },
+    {
+      "file": "Electronics-0134.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "37cebf93d1a6009cf8253e62a3511fca7ef4ee4365578348bbf53fb7876d59e9"
+    },
+    {
+      "file": "Electronics-0135.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "eb37967112cf8e19065ffb6c4b5446a9d160cf2c6653bde5b1d00dfe327e725b"
+    },
+    {
+      "file": "Electronics-0136.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "d202eff9c823d0d6ac2f28110c24d514f472dbb3d74652a0ed587bf7381149c6"
+    },
+    {
+      "file": "Electronics-0137.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "ec1c2aed3d6affa7f5e3ca73c1fa1dbc188ec4783c243fbf72205c147d603538"
+    },
+    {
+      "file": "Electronics-0138.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "940b63d2299f9c99bafee48ccd639b715f9644bb7c826a29e8ec5a6c5da4b80c"
+    },
+    {
+      "file": "Electronics-0139.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "435b031a6d178c9dc650a3bc8cb07c64d1954e7d5c2ad6f90d28f65558a992d2"
+    },
+    {
+      "file": "Electronics-0140.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "b41c4feacc64363a9b2bb0d2ef1cf4f43509f5b31c458186c87b7b88fc4fa486"
+    },
+    {
+      "file": "Electronics-0141.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "210062acfead6a303b5f5f105675b17000e3d0136b15434149ac66fe1d1d0898"
+    },
+    {
+      "file": "Electronics-0142.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "9d65c38fee9840dfcf08b69f6cb7ba46c0bee7f3a3afb5da28e1692049972f68"
+    },
+    {
+      "file": "Electronics-0143.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "34bc2cbf2ccaea8d20e5a326921c26c31dcb7900a29b7660d9b57a1352f2598a"
+    },
+    {
+      "file": "Electronics-0144.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "1d6f64dbe14b79d213fab27cfbc5dde4db82a7438428365f6a9b6be9907c1f9a"
+    },
+    {
+      "file": "Electronics-0145.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "4d9e8e8a83ee155ff8a05fbd98a8c11596d436f7f91863d2301e0a93002565f7"
+    },
+    {
+      "file": "Electronics-0146.npz",
+      "category": "Electronics",
+      "rows": 2048,
+      "empty_text_rows": 0,
+      "sha256": "c31f515ea4dc97b255210cbea50aaec42bef97676f7a00d55a0588d464bfa35c"
+    },
+    {
+      "file": "Electronics-0147.npz",
+      "category": "Electronics",
+      "rows": 1141,
+      "empty_text_rows": 0,
+      "sha256": "2ff30945984906b23c3776cf9a1fefc0010e55fa971f9e12a496dfa529809a80"
+    }
+  ],
+  "counts": {
+    "All_Beauty": {
+      "train": 5678,
+      "excluded": 1320,
+      "validation": 1238,
+      "test": 134
+    },
+    "Appliances": {
+      "excluded": 3844,
+      "train": 10771,
+      "validation": 2625,
+      "test": 639
+    },
+    "Beauty_and_Personal_Care": {
+      "excluded": 32860,
+      "train": 114673,
+      "validation": 28636,
+      "test": 13092
+    },
+    "Electronics": {
+      "train": 216572,
+      "excluded": 37297,
+      "validation": 35838,
+      "test": 12490
+    }
+  },
+  "invocation_seconds": 60483.946217875
+}

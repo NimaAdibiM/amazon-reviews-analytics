@@ -1,0 +1,52 @@
+{
+  "categories": [
+    "All_Beauty",
+    "Appliances",
+    "Beauty_and_Personal_Care",
+    "Electronics"
+  ],
+  "sources": {
+    "features.csv.gz": "acb3b064f3520cd505410518d8e4e674c81b1355b5726b342195690c55d66b7f",
+    "feature_contract.json": "a576413ca7cde89b8d90e5b3449cc933baf2aef67bdcff67120f6b25f44f6ec2",
+    "labels.csv.gz": "382d6d8299b640055090c9b9ba08a9a33dfad3bd45d0170e147e05f2d3bab5a1",
+    "assignments": "38524d8f0cbe9f88f4dc709758fb415e953be13a56c4d0f6462f0c498566c9e9",
+    "e5_zip": "4d95b58a367e1568c74d70c756e74dc4bb8e8b6e34726498b619e31f5411e40c",
+    "prepare_code": "12cd01d4b7218655f1fa7b390662dbb3e6cd550de2c57556037a90dd42a7259c"
+  },
+  "schemas": {
+    "All_Beauty": "a9f49cd7e0a3e98043ce85ae7e1da6e7a1229368f9e94014afef5a93b2e4c84a",
+    "Appliances": "c250553db88bacc63b73e5c33154d60fa30362e58608952b5e535edf6aa9c974",
+    "Beauty_and_Personal_Care": "5cb03b950dc02a6647f46ce98b69c93ffed92d3b3674be8d83708b6181b41e05",
+    "Electronics": "14df1dbe33d83a10ccd270d88088d32dc80e391182a0043a623260368591f9e1"
+  },
+  "representation": "multilingual-e5-small/384",
+  "rows": 517707,
+  "shards": 255,
+  "counts": {
+    "All_Beauty": {
+      "train": 5678,
+      "excluded": 1320,
+      "validation": 1238,
+      "test": 134
+    },
+    "Appliances": {
+      "excluded": 3844,
+      "train": 10771,
+      "validation": 2625,
+      "test": 639
+    },
+    "Beauty_and_Personal_Care": {
+      "excluded": 32860,
+      "train": 114673,
+      "validation": 28636,
+      "test": 13092
+    },
+    "Electronics": {
+      "train": 216572,
+      "excluded": 37297,
+      "validation": 35838,
+      "test": 12490
+    }
+  },
+  "aggregation": "mean of observed review embeddings, then L2; zero if all texts empty"
+}

@@ -1,0 +1,652 @@
+{
+  "artifacts": [
+    {
+      "bytes": 418237,
+      "path": "All_Beauty/cohort.json",
+      "sha256": "8dcc9cb163f1565c4c46d4640ad102af1d1f8ac918b43713d6f3d29f1d9f3c77"
+    },
+    {
+      "bytes": 102001,
+      "path": "All_Beauty/cohort.png",
+      "sha256": "2ac23e8aefd8d64946769be0f19cc38bd8b833d2c54e58ad23c686c300e6f3f2"
+    },
+    {
+      "bytes": 151562,
+      "path": "All_Beauty/cohort_rates.csv",
+      "sha256": "3c1b8bfba9f227d743f7778079ce727a441a76212ccab63fb7c6fd40ff254d14"
+    },
+    {
+      "bytes": 6978,
+      "path": "All_Beauty/distributions.csv",
+      "sha256": "2ad40a2ecfd2c5d73ff3894e238ba8b0fcd34f0b16ce4bd564aed491e92c3346"
+    },
+    {
+      "bytes": 456,
+      "path": "All_Beauty/E09_METADATA_SENSITIVITY.csv",
+      "sha256": "b7d72d4a43a74bf41091512750dd1ad52e614189f080a1e05da33adcbb2c3130"
+    },
+    {
+      "bytes": 3456,
+      "path": "All_Beauty/E26_E27_EXACT_NUMERIC.csv",
+      "sha256": "a2259c8094fd50e48adbc4d69913c39a8234f7581821813172e90fe2b39e48b1"
+    },
+    {
+      "bytes": 179042,
+      "path": "All_Beauty/multivariate.json",
+      "sha256": "75c9a8fd6d927b8c247d05a455c1de5b0c7b6c5724927e5edff9450f8fdb4ecd"
+    },
+    {
+      "bytes": 103225,
+      "path": "All_Beauty/multivariate.png",
+      "sha256": "7b2ecdf17c694f9bf27456fe77dc579d0e5854e10e3a801dfef5749054dac946"
+    },
+    {
+      "bytes": 101242,
+      "path": "All_Beauty/multivariate_extended.png",
+      "sha256": "1b02623ebc418382985107e6d676c009256208a9135412182e47b30ba2fc9f89"
+    },
+    {
+      "bytes": 15254,
+      "path": "All_Beauty/MULTIVARIATE_FA.md",
+      "sha256": "1e3a97ce2ccf3e8e0258786759c0c9659770cb5483d8f2dedbe8f6511501cea5"
+    },
+    {
+      "bytes": 65480,
+      "path": "All_Beauty/multivariate_missingness.png",
+      "sha256": "edbab16c6aa6f4f5fc462ff06cde4c43533a4b1e71bb42c9516bd6848dbd3ce8"
+    },
+    {
+      "bytes": 47606,
+      "path": "All_Beauty/multivariate_rates.csv",
+      "sha256": "eedb4b6e9f49905857104598db49232545b75278b4a301e1b181db92c5b919b3"
+    },
+    {
+      "bytes": 207593,
+      "path": "All_Beauty/univariate.json",
+      "sha256": "b7959c1e9f08314bf7eb034c12c6f3edda33237667922a90a334b395492a6ddc"
+    },
+    {
+      "bytes": 114798,
+      "path": "All_Beauty/univariate.png",
+      "sha256": "e617d86353cd1208921fbb0498eed50cd040574f7d5b8b0e208fcf700577bad2"
+    },
+    {
+      "bytes": 382,
+      "path": "All_Beauty/univariate_category_imbalance.csv",
+      "sha256": "f80bf000d1251d0147662c6c072eace755960a4290009fdc09140d97037e5eda"
+    },
+    {
+      "bytes": 209,
+      "path": "All_Beauty/univariate_category_path_states.csv",
+      "sha256": "3cae602904a1ac8b7964b0dffb7e2407200f816cbc44c8f47b5e959155b2b10a"
+    },
+    {
+      "bytes": 47867,
+      "path": "All_Beauty/univariate_extended.json",
+      "sha256": "af0ae3a145dfd1f289edc791051e3734b33f771627685f9e2d66ed0a97259d16"
+    },
+    {
+      "bytes": 156908,
+      "path": "All_Beauty/univariate_extended.png",
+      "sha256": "2a919d429e298c5da8945bd5cc7830f25daf88eb36ba4f27d2607108dc90fef7"
+    },
+    {
+      "bytes": 16862,
+      "path": "All_Beauty/UNIVARIATE_EXTENDED_FA.md",
+      "sha256": "00593ce0d7be21401ab3f039ba033aba3e2bbaea34b95b3979b51d2422d5f2a4"
+    },
+    {
+      "bytes": 3140,
+      "path": "All_Beauty/univariate_extended_numeric.csv",
+      "sha256": "b71fde26c9373ed75856f373d6352c722eab7df48757d9070769411e1ac820c8"
+    },
+    {
+      "bytes": 10698,
+      "path": "All_Beauty/UNIVARIATE_FA.md",
+      "sha256": "75881ddc65bbf04acbb888dec88f86c8d95fe8290f14a0f6498fafbe3cfa64e7"
+    },
+    {
+      "bytes": 6739,
+      "path": "All_Beauty/univariate_field_states.csv",
+      "sha256": "a1b87d53e17e1a9e17a38dcbffe3b195ba554a44642cdbd38baa645d2bb0cc30"
+    },
+    {
+      "bytes": 11381,
+      "path": "All_Beauty/univariate_monthly_utc.csv",
+      "sha256": "2fe38e28630c01ec6c03e9c44d42c6ce489b79f3e398cd44363a21374d71adde"
+    },
+    {
+      "bytes": 853,
+      "path": "All_Beauty/univariate_nominal_metadata.csv",
+      "sha256": "7089f0070d3242249bef2dc929c74f3e99f29510a0f70447290a02820dcad03b"
+    },
+    {
+      "bytes": 71005,
+      "path": "All_Beauty/univariate_rates.csv",
+      "sha256": "a03c8d98139334bb1ed84d6ab7d5560bc1bb84fe36766c34c6b8f6fcf9383c0c"
+    },
+    {
+      "bytes": 239,
+      "path": "All_Beauty/univariate_reviewer_volume_groups.csv",
+      "sha256": "e2ccce195f62b05fa2fac7ec56a9200d42440dc32a9e7199223da17eb9d0de38"
+    },
+    {
+      "bytes": 410162,
+      "path": "Appliances/cohort.json",
+      "sha256": "8dfec56225ea7293b8bfd98268bcfc1567ae45193055f312ee7ccb3e08c9f7e1"
+    },
+    {
+      "bytes": 102256,
+      "path": "Appliances/cohort.png",
+      "sha256": "5cfd97a23e5e4e371d045e97056204e9aa8f4fabf7a14b2259d3d3975946cca1"
+    },
+    {
+      "bytes": 153741,
+      "path": "Appliances/cohort_rates.csv",
+      "sha256": "8ca95575e3bfb48cf9e1d2a1b0436fc5e08f5f7c6d9bf19659609975b63081f8"
+    },
+    {
+      "bytes": 7096,
+      "path": "Appliances/distributions.csv",
+      "sha256": "bb1a1bfeea20f758951087496a37e5dffbf1dc28efd8473101b73bb5eefb5e2d"
+    },
+    {
+      "bytes": 452,
+      "path": "Appliances/E09_METADATA_SENSITIVITY.csv",
+      "sha256": "1015de2b252e0a40a3f38d0532edfee5496f9b365affb1bb7ebe71782bd9cff2"
+    },
+    {
+      "bytes": 3557,
+      "path": "Appliances/E26_E27_EXACT_NUMERIC.csv",
+      "sha256": "15a31c200f10fa97116fad7e597bf7f15580c499c23486387833f488327330c7"
+    },
+    {
+      "bytes": 179636,
+      "path": "Appliances/multivariate.json",
+      "sha256": "1470c40013600d4eab7e709d9fad38abaf747dc90d4e9d2ca0ee87f084c7f3fd"
+    },
+    {
+      "bytes": 104263,
+      "path": "Appliances/multivariate.png",
+      "sha256": "28be1c2d5a97ca8a55cf75ae62abbc1cfc34b39c6dd2647b792da31217acc4b9"
+    },
+    {
+      "bytes": 99359,
+      "path": "Appliances/multivariate_extended.png",
+      "sha256": "1937119a8125a845beb1c25c29ba7e34eaa3bd9ce21577e976661a304561ad65"
+    },
+    {
+      "bytes": 15187,
+      "path": "Appliances/MULTIVARIATE_FA.md",
+      "sha256": "c7dd803e297d13ab4b0e0b6e68f7c6a0ec3b881ed8081108704aef389aafadf1"
+    },
+    {
+      "bytes": 65503,
+      "path": "Appliances/multivariate_missingness.png",
+      "sha256": "0a0cd883b73392ded574c2303c28d718286e9dd53b7e8763daa4a12f84171334"
+    },
+    {
+      "bytes": 48558,
+      "path": "Appliances/multivariate_rates.csv",
+      "sha256": "853de0a0952b8afbf4d9a3bb9f37ed3cd63d880067fa9c1608089e65cb6befe7"
+    },
+    {
+      "bytes": 230780,
+      "path": "Appliances/univariate.json",
+      "sha256": "a064dec186569ebd9cfd1643e3b9bdd070cba2fab76ecd5601b234335c8f2e96"
+    },
+    {
+      "bytes": 114370,
+      "path": "Appliances/univariate.png",
+      "sha256": "da8af60c61bf01a989fe35ffed75270790060409e21adb179cc43408b540533f"
+    },
+    {
+      "bytes": 1001,
+      "path": "Appliances/univariate_category_imbalance.csv",
+      "sha256": "f4ec3d3b0a70cdfa49d4efc9d2165b1410e595620a7649e11305f6832ecf38c2"
+    },
+    {
+      "bytes": 236,
+      "path": "Appliances/univariate_category_path_states.csv",
+      "sha256": "4d86f6d8d4557966ce9963a922dcc4ad7c25bd79a6eba696a0344168c733087f"
+    },
+    {
+      "bytes": 63954,
+      "path": "Appliances/univariate_extended.json",
+      "sha256": "2cae5015535e44513ba5e7dcbf12bc9f5e703290423418da48da3a7965513f11"
+    },
+    {
+      "bytes": 159782,
+      "path": "Appliances/univariate_extended.png",
+      "sha256": "f504fa0939d99ad9c7ca446416193cb6070cf819a9210355a4a4c80b4a7e916b"
+    },
+    {
+      "bytes": 23596,
+      "path": "Appliances/UNIVARIATE_EXTENDED_FA.md",
+      "sha256": "d18e57b04befd8757b4509acc20103366e9c94d70e2a1a6e8da39007bb04e6a2"
+    },
+    {
+      "bytes": 3225,
+      "path": "Appliances/univariate_extended_numeric.csv",
+      "sha256": "71480b1a30036bce7b440e9a665f2b912b1c049bca99fad2a0030ef1e67337a9"
+    },
+    {
+      "bytes": 10761,
+      "path": "Appliances/UNIVARIATE_FA.md",
+      "sha256": "ca990f9fa889fb2ac3caeac2ff3e04e02aed610325023940701b073a15fa4543"
+    },
+    {
+      "bytes": 7404,
+      "path": "Appliances/univariate_field_states.csv",
+      "sha256": "316ff63e1676fc52cd223ab7c68f6e8966dea5f4ba909e55778298c619a75427"
+    },
+    {
+      "bytes": 11321,
+      "path": "Appliances/univariate_monthly_utc.csv",
+      "sha256": "614a2cde6ac03151200cc782a6128612fc1d17246a967feac724d044357e4e02"
+    },
+    {
+      "bytes": 6580,
+      "path": "Appliances/univariate_nominal_metadata.csv",
+      "sha256": "524c6b07d808f8d8f2ec37cba92b8c688172eeb1b4a0e4878ff5ed579ecc1149"
+    },
+    {
+      "bytes": 83509,
+      "path": "Appliances/univariate_rates.csv",
+      "sha256": "089e87ed43132e1598258320db250681c8cc479ea44d0c41f727071989827939"
+    },
+    {
+      "bytes": 244,
+      "path": "Appliances/univariate_reviewer_volume_groups.csv",
+      "sha256": "22dd909764bb2f5d991afdf6b9a71fd227642f304661826b214881517631b0f9"
+    },
+    {
+      "bytes": 505267,
+      "path": "Beauty_and_Personal_Care/cohort.json",
+      "sha256": "739076d62a58137f9a478f636463b9223c6f8389af0733d36e67a1e1082fd022"
+    },
+    {
+      "bytes": 105263,
+      "path": "Beauty_and_Personal_Care/cohort.png",
+      "sha256": "299d51aa433afa6b9a200a4b6fc7acb87100cf161a7b16fafa41b8da3fd2c8a2"
+    },
+    {
+      "bytes": 197986,
+      "path": "Beauty_and_Personal_Care/cohort_rates.csv",
+      "sha256": "646ac907e5ea0d05455b84c661487fbd01dacd936c2949dfe42b21efbe8653e4"
+    },
+    {
+      "bytes": 7246,
+      "path": "Beauty_and_Personal_Care/distributions.csv",
+      "sha256": "7c478ebfccd8b4b26867a8178ed8730a7a5f4dee8d0383be6465b3742e93f920"
+    },
+    {
+      "bytes": 466,
+      "path": "Beauty_and_Personal_Care/E09_METADATA_SENSITIVITY.csv",
+      "sha256": "9f88107be8c8c782f767209b2c4439ca40568c89e79cc207185a8789086f8e76"
+    },
+    {
+      "bytes": 3653,
+      "path": "Beauty_and_Personal_Care/E26_E27_EXACT_NUMERIC.csv",
+      "sha256": "305c00d7625ccb265f078236d3736bb81213330e0273bcfd82572584646df442"
+    },
+    {
+      "bytes": 185936,
+      "path": "Beauty_and_Personal_Care/multivariate.json",
+      "sha256": "99dd36f6479ca6e72b6c0dd8c393aa80e6086f3575a0ea8706d22a2e71d39743"
+    },
+    {
+      "bytes": 106385,
+      "path": "Beauty_and_Personal_Care/multivariate.png",
+      "sha256": "0e07b88ff4425906d1ceaa1c002f91cf57b5fed71c869b1e0d826ef4e50586b7"
+    },
+    {
+      "bytes": 103507,
+      "path": "Beauty_and_Personal_Care/multivariate_extended.png",
+      "sha256": "80b4a96304118d929c92c7fa71e5495db02e207e69980722295f2a25e6c6b262"
+    },
+    {
+      "bytes": 15864,
+      "path": "Beauty_and_Personal_Care/MULTIVARIATE_FA.md",
+      "sha256": "4cba624404d36d94b0f7e6ec37d1277f37402c161d2ee11cfaa3fa4020166d49"
+    },
+    {
+      "bytes": 67563,
+      "path": "Beauty_and_Personal_Care/multivariate_missingness.png",
+      "sha256": "27eab01b1760863db92af922a061dda043787f2f9abd3bb85efff9144a753a16"
+    },
+    {
+      "bytes": 52073,
+      "path": "Beauty_and_Personal_Care/multivariate_rates.csv",
+      "sha256": "65f0e6065765ce0cf7a50a075db3dccd3557314f6b9db7692211f9b468c21ed2"
+    },
+    {
+      "bytes": 244880,
+      "path": "Beauty_and_Personal_Care/univariate.json",
+      "sha256": "4d6de1215b52eaef2897cc9c01a3169c725e1d1c5a381fbafb4022968df08b78"
+    },
+    {
+      "bytes": 118911,
+      "path": "Beauty_and_Personal_Care/univariate.png",
+      "sha256": "2390e203811fdfa99ca0f5c2d3c1a9cfad0a9eaed59e573a3bd4a6f866079ce8"
+    },
+    {
+      "bytes": 1073,
+      "path": "Beauty_and_Personal_Care/univariate_category_imbalance.csv",
+      "sha256": "137ce1f8bfce1de642844651ab7f376c7cb4a769b6d9d879e09de02e8f3f4985"
+    },
+    {
+      "bytes": 216,
+      "path": "Beauty_and_Personal_Care/univariate_category_path_states.csv",
+      "sha256": "ccd6920774242196057e29e969a72a52db6c991022632b915ddb87d935188735"
+    },
+    {
+      "bytes": 70689,
+      "path": "Beauty_and_Personal_Care/univariate_extended.json",
+      "sha256": "0571bb23e6b33b6e0ae41008eb0877e923a065ec008b9ffaebde8c5a2c1ba754"
+    },
+    {
+      "bytes": 164871,
+      "path": "Beauty_and_Personal_Care/univariate_extended.png",
+      "sha256": "a683578a1b5295106e50f550224df43eeac472ceaa259b024ceb2a95da132279"
+    },
+    {
+      "bytes": 24909,
+      "path": "Beauty_and_Personal_Care/UNIVARIATE_EXTENDED_FA.md",
+      "sha256": "1ba0eefc2f2259aa4453379e7b4032755ac00195b6ac08ab837fe706eb958e67"
+    },
+    {
+      "bytes": 3333,
+      "path": "Beauty_and_Personal_Care/univariate_extended_numeric.csv",
+      "sha256": "1555c013673db7305ad279f1fce006e20dc258594456a81a562ce26e683579c4"
+    },
+    {
+      "bytes": 10936,
+      "path": "Beauty_and_Personal_Care/UNIVARIATE_FA.md",
+      "sha256": "f652e791fed4b7e0854061be888e1889c684c9df6e20c9c59ab7a02e7613d2c0"
+    },
+    {
+      "bytes": 7717,
+      "path": "Beauty_and_Personal_Care/univariate_field_states.csv",
+      "sha256": "af2430953c6199d766d74aee017fe64dbb6dcc52d6be696fed00900b32eded0c"
+    },
+    {
+      "bytes": 12681,
+      "path": "Beauty_and_Personal_Care/univariate_monthly_utc.csv",
+      "sha256": "28dcbbc6e38c5f61ab84c41bc460f6cd72f01d2b69f02ad113e6c34d93dbc803"
+    },
+    {
+      "bytes": 7813,
+      "path": "Beauty_and_Personal_Care/univariate_nominal_metadata.csv",
+      "sha256": "af46f143d45eeef753d9f8ed394edce444ee2eb17cfad632a25398ac5628d0db"
+    },
+    {
+      "bytes": 91953,
+      "path": "Beauty_and_Personal_Care/univariate_rates.csv",
+      "sha256": "15fe9ddc64c928c31b6655daa753019291daa80171153894fcd8e05771570772"
+    },
+    {
+      "bytes": 274,
+      "path": "Beauty_and_Personal_Care/univariate_reviewer_volume_groups.csv",
+      "sha256": "79e064445318349277b205d5105b61d685b6594d08d781e7017b3b8d6c057e8e"
+    },
+    {
+      "bytes": 6803,
+      "path": "category_by_star.csv",
+      "sha256": "ff1f135a7aa36dd595ef58675888c3953c275abed98ce34bf82c389bb0b83788"
+    },
+    {
+      "bytes": 14712,
+      "path": "category_by_star.json",
+      "sha256": "686c2bf66857b1cf7b8b0809fe75f83ccf1f324ab0ba727875241b47f666cfac"
+    },
+    {
+      "bytes": 2187,
+      "path": "category_comparison.csv",
+      "sha256": "99c48264fea4175c1fc8caf657c8ead4831f3575a5c13e753d216e68877f2c6b"
+    },
+    {
+      "bytes": 4931,
+      "path": "category_comparison.json",
+      "sha256": "dd1febb56272a1c5602802d4dff781863b603d7946af120d407cf918ecb87b35"
+    },
+    {
+      "bytes": 133728,
+      "path": "category_comparison.png",
+      "sha256": "f68353c058620968756cf7e7dac92525cb34b9ce533049ee7f236998f38fd465"
+    },
+    {
+      "bytes": 2130,
+      "path": "CATEGORY_COMPARISON_FA.md",
+      "sha256": "218d6109a654fa4f5d4a1dad7ea4ea492b1c63888b78f79c620eec9a6218c80b"
+    },
+    {
+      "bytes": 73955,
+      "path": "cohort_policy_comparison.json",
+      "sha256": "0f4b9817a200b714fc5fd0e0d082d3a7849d7383c1df8614e55ea1005203d65a"
+    },
+    {
+      "bytes": 6488,
+      "path": "COHORT_POLICY_COMPARISON_FA.md",
+      "sha256": "2ec2e1b301fce878fede3c44cbf876212d98bb337427ecf453551bc1f6dab1b9"
+    },
+    {
+      "bytes": 10723,
+      "path": "DEFINITIONS_FA.md",
+      "sha256": "d1678b0555fce92fa13ae4e21f3a588e88272f8279052b2abe4b8736b2b5295e"
+    },
+    {
+      "bytes": 831,
+      "path": "E09_GLOBAL_CORE_SENSITIVITY.csv",
+      "sha256": "1ee646afac75ae7da2452daa0671ba92bafbedd2762f7ed4f7b043519e2b8671"
+    },
+    {
+      "bytes": 1689,
+      "path": "E38_PRICE_BAND_ASSOCIATIONS.csv",
+      "sha256": "3b3bba9057095cc49387860dc831d220fa94ca37483e2244c27ca85b8817eadc"
+    },
+    {
+      "bytes": 588210,
+      "path": "Electronics/cohort.json",
+      "sha256": "f7d899965c5a9cffe7c416038a638407e16f28f27f6b7692c6c9aff5d51e0d7f"
+    },
+    {
+      "bytes": 102013,
+      "path": "Electronics/cohort.png",
+      "sha256": "ef57975caa41e312c45a8796ff6ba101cdec4ed25339ba5b3947413a169682c9"
+    },
+    {
+      "bytes": 234476,
+      "path": "Electronics/cohort_rates.csv",
+      "sha256": "2871bba92608364277c074ee54978f99b646a6c7530d41f4689e69b9caee9c91"
+    },
+    {
+      "bytes": 7271,
+      "path": "Electronics/distributions.csv",
+      "sha256": "57532d74fa0d9219d4e70785f385d46aeb70f16a1f7ecddc7a7b44d869bd3c84"
+    },
+    {
+      "bytes": 464,
+      "path": "Electronics/E09_METADATA_SENSITIVITY.csv",
+      "sha256": "dcd89e401a367a8b368a918e94b6a2ce72ac763f65187de02187b78525096059"
+    },
+    {
+      "bytes": 3674,
+      "path": "Electronics/E26_E27_EXACT_NUMERIC.csv",
+      "sha256": "72a167d950aff005674b3930f034e5998fc81b7943102d3eab3ce645983b8545"
+    },
+    {
+      "bytes": 193764,
+      "path": "Electronics/multivariate.json",
+      "sha256": "37337c2559440e993fadd6149d857b813ccce70f78e4519f03958896aa9ae49d"
+    },
+    {
+      "bytes": 104874,
+      "path": "Electronics/multivariate.png",
+      "sha256": "e003496c9a1742713dd03e76ae2338af2c57a61253bb6068e5336f67e1cb3aba"
+    },
+    {
+      "bytes": 101252,
+      "path": "Electronics/multivariate_extended.png",
+      "sha256": "247625f49e6b40d92cd659fb02e2d7ebfd4b289b51beefbd0bc25c1741cc192f"
+    },
+    {
+      "bytes": 16401,
+      "path": "Electronics/MULTIVARIATE_FA.md",
+      "sha256": "1f81144b8d2f54507d2e0fedaeb6db435efddb87daa6c1ee8de5795c6d4b45a9"
+    },
+    {
+      "bytes": 65561,
+      "path": "Electronics/multivariate_missingness.png",
+      "sha256": "1adccad20c938753ba067ada5afcffd74ae2233bb5accaaa7f0da112ee35630a"
+    },
+    {
+      "bytes": 56661,
+      "path": "Electronics/multivariate_rates.csv",
+      "sha256": "f697d0d64970991101997ba21ac5ed575274702f5d536fb7ae3d4c29d3fba250"
+    },
+    {
+      "bytes": 258660,
+      "path": "Electronics/univariate.json",
+      "sha256": "b497cb04571884af01117ccacb8e6c6bf7d7d5447460cedaa901ecaab3cd8f25"
+    },
+    {
+      "bytes": 114296,
+      "path": "Electronics/univariate.png",
+      "sha256": "a6a9956891b4922f8b19a4ba6b27be4986b1d291b8f8863ecdd722c587f8b613"
+    },
+    {
+      "bytes": 1260,
+      "path": "Electronics/univariate_category_imbalance.csv",
+      "sha256": "073b6b7e41daedb23a49b90b072bb91d3f4c85d2c178726bbc64fe5357475181"
+    },
+    {
+      "bytes": 252,
+      "path": "Electronics/univariate_category_path_states.csv",
+      "sha256": "3d031e3f38d959e120c781393a0cc987a03531c878892cb0274c20bdbfb8d909"
+    },
+    {
+      "bytes": 78797,
+      "path": "Electronics/univariate_extended.json",
+      "sha256": "faaea00772a16580638b8d859af66a645df5ef1710fa58e94e59884b0596a3d0"
+    },
+    {
+      "bytes": 163807,
+      "path": "Electronics/univariate_extended.png",
+      "sha256": "949b9365459dce34a09f5d5e77af76f966f671567ebe90f3a4d9cff2d0ac0394"
+    },
+    {
+      "bytes": 26208,
+      "path": "Electronics/UNIVARIATE_EXTENDED_FA.md",
+      "sha256": "9154627fb8a069779504d081ef0d802ad92f87538abed4e4cbdb85aea523f3b5"
+    },
+    {
+      "bytes": 3351,
+      "path": "Electronics/univariate_extended_numeric.csv",
+      "sha256": "1eb388cf40330e5e63b7b2ec267a8e26b304a61c5715214a4b1688bdbb3e364c"
+    },
+    {
+      "bytes": 10936,
+      "path": "Electronics/UNIVARIATE_FA.md",
+      "sha256": "604739d937e2b4147e0983fcf94cbcf7ae1846ffd5b9debce957ef2b33146a5f"
+    },
+    {
+      "bytes": 7791,
+      "path": "Electronics/univariate_field_states.csv",
+      "sha256": "163bd8ee9ea79525c9f091025be93aca13db188709631ead2bfa6e430eb26508"
+    },
+    {
+      "bytes": 14246,
+      "path": "Electronics/univariate_monthly_utc.csv",
+      "sha256": "23985e59b49d2709398ccb7dd5d66433507fe9079016c706252318d519037b90"
+    },
+    {
+      "bytes": 8753,
+      "path": "Electronics/univariate_nominal_metadata.csv",
+      "sha256": "beb864ddd0a8822638d8a9302e5cac2dc6e38eab9c7fa1640fdd91ac51a02121"
+    },
+    {
+      "bytes": 99580,
+      "path": "Electronics/univariate_rates.csv",
+      "sha256": "5dd42d753179fd1786d94a8b99866a492c232f04957a4f60a92bb7877ee4f9a2"
+    },
+    {
+      "bytes": 275,
+      "path": "Electronics/univariate_reviewer_volume_groups.csv",
+      "sha256": "55f4d51fd76ddf0fdeac7f1730f8e1fa4a0cd82b2aac530f93a18f26a14e22a3"
+    },
+    {
+      "bytes": 2280,
+      "path": "global_product_rates.csv",
+      "sha256": "2360dfd580d7ba7113aff167201a2f94a35da5ed9e29a5eedc65d24708156ee5"
+    },
+    {
+      "bytes": 21530,
+      "path": "global_products.json",
+      "sha256": "4b789760f0fab52dcfb5d6722e198bd19efc7eb41ae39771e45008cbe978f6ac"
+    },
+    {
+      "bytes": 6398,
+      "path": "INTERPRETATION_E56_FA.md",
+      "sha256": "9e338e0b1484e1a227fec7e26bc6f411d7c1c52564f9240c126bcf861335d5c3"
+    },
+    {
+      "bytes": 30156,
+      "path": "manifest.json",
+      "sha256": "7f106e54b1fd26fdef29c2fd43ddd09e265ec04d81c514723d833499ccb70a95"
+    },
+    {
+      "bytes": 1480,
+      "path": "PHASE_BOUNDARY_E57_FA.md",
+      "sha256": "cc75222e8ec83c12fb900a2415c0d2ea6564bb605af120427d23145bea8bf2ae"
+    },
+    {
+      "bytes": 13711,
+      "path": "PRECISION_E09_E26_E27_FA.md",
+      "sha256": "7de98516a34fa999229d22bf7351dcbf9f3e4d3ef3d5cb3be14b6f4c3596c2cf"
+    },
+    {
+      "bytes": 4383,
+      "path": "RESEARCH_CONTRACT_E01.json",
+      "sha256": "8af865db1a6b39892d70ee785eb0e8ab6c151b84c07d6191bcaec9412ba1a885"
+    },
+    {
+      "bytes": 3489,
+      "path": "RESEARCH_CONTRACT_E01_FA.md",
+      "sha256": "62ee08bff8e2b1ac4914c55dbd4fc56e788974f86790f46d24e038aee962a995"
+    },
+    {
+      "bytes": 833,
+      "path": "RESOURCE_PLAN.json",
+      "sha256": "b537932877c45d8f96ea0a161dcf8669b5d68d824665d657fb27a3f7d8a74b42"
+    },
+    {
+      "bytes": 1416,
+      "path": "RUN_CONFIG_SNAPSHOT.json",
+      "sha256": "cab6665556b5534362dd99b7b2001538c4323748010effb7a6222faacface690"
+    },
+    {
+      "bytes": 2410,
+      "path": "RUN_STATUS.json",
+      "sha256": "b457c75607c4c30f239ef03b7fa7f8ddd1106c879dba8374b4e78a36f2a030cb"
+    },
+    {
+      "bytes": 1349,
+      "path": "scan_counts.csv",
+      "sha256": "9e9100bf5cae80753dd72482407f5313e01e47838874a2ff5b093cf339390f0d"
+    },
+    {
+      "bytes": 1872,
+      "path": "SPLIT_DESIGN_E51.json",
+      "sha256": "2edc0acb37ec380fa6dd8e16f0b963998e24d96a8d810f56c5b4dba78b360e76"
+    },
+    {
+      "bytes": 2538,
+      "path": "SPLIT_DESIGN_E51_FA.md",
+      "sha256": "56bc32ca9a78e327e2384a5983307ca4bcbfebeeea54ecc9e1cb00199f9f85b5"
+    }
+  ],
+  "policy": "sha256 of file bytes, relative paths, excluding this inventory only; not evidence of input provenance",
+  "schema_version": 1,
+  "scope": "completed_run_outputs_only"
+}

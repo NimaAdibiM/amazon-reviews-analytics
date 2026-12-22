@@ -1,0 +1,20 @@
+{
+  "scope": "Layout migration after the recorded benchmark. Historical source and all original numerical evidence are retained. The relocated source is not represented as the original executed source. No model fits or predictions were changed. Frozen replay verifies both the original recorded code and the relocated code before using it.",
+  "frozen_source": {
+    "preprocessing/prepare_inputs.py": {
+      "recorded_source": "audit/recorded_code/prepare_inputs.py.original",
+      "original_sha256": "12cd01d4b7218655f1fa7b390662dbb3e6cd550de2c57556037a90dd42a7259c",
+      "relocated_sha256": "3afc541cbac23d11767bda4008d86d6f19a0009e995fcefa1ce880369d21ebf8"
+    },
+    "training/run.py": {
+      "recorded_source": "audit/recorded_code/run.py.original",
+      "original_sha256": "9eaf72ae13e58377dfcf87b4b4a4f07068b57ef7a9f7191e15adb5b59464d214",
+      "relocated_sha256": "88c3125238cdab5d1238a9a6854446232422a57966d46a2d121944ec0d128d02"
+    },
+    "training/frozen.py": {
+      "recorded_source": "audit/recorded_code/frozen.py.original",
+      "original_sha256": "ec16a13cbc9b67bcb87d6ad7f7edbaeaec5b48c6e30273ddbe068f91ee366729",
+      "relocated_sha256": "4afa47118a5370af0941a06c6992c8e1b09d9025053d24d8145817f7595cf234"
+    }
+  }
+}

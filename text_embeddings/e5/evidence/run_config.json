@@ -1,0 +1,59 @@
+{
+  "scope": "all",
+  "source": {
+    "assignments_sha256": "38524d8f0cbe9f88f4dc709758fb415e953be13a56c4d0f6462f0c498566c9e9",
+    "cohort_sha256": {
+      "All_Beauty": "eb1bd0ee4ae579a2754a342ecee10f014b9285ff0624c264768f2eb7f3ebf32e",
+      "Appliances": "8f77b284a80de33d35e9bc028619e23178d06444a292b5d5f09c1c9e0d4cbc2b",
+      "Beauty_and_Personal_Care": "74282b91983f21c0affc4d491a2b12d086537a26679f66fedb5581f5324a60df",
+      "Electronics": "8892deae119a9d62db838d20505d15390a1b772d28609914e6b2737c59e56518"
+    },
+    "preparation_sha256": {
+      "features.py": "0ccd80d0e4cfe29f6afac44ebd2dfd0f54b57305cba533f771bd6f060d691eb5",
+      "feature_representation/contracts.py": "6a18a8c9ea136ea235b6e42a7cfe438e8b686ff515fe5c5237241699167ca9c9",
+      "feature_representation/semantic.py": "1de1ed3cb14d97e2407836786ca39687904cf3af13a44271585a944d5674c44e"
+    },
+    "script_sha256": "0bd4ecdfd36c54c9bb7e4711e83dec16551c7adb7cd61c638bb19f59b883c93f"
+  },
+  "encoder": {
+    "model_id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "model_files_hash": "ed4729c272235ccebd8d7c887b2a97d203cf2835dae956e59fe203c58faf9950",
+    "license": "mit",
+    "model_file_bytes": 493292828,
+    "prefix": "query: ",
+    "trust_remote_code": false,
+    "local_files_only": true,
+    "normalization": true,
+    "device_requested": "cpu",
+    "stub": false,
+    "dimension": 384,
+    "max_seq_length": 512,
+    "device_actual": "cpu",
+    "tokenizer_class": "XLMRobertaTokenizerFast",
+    "versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "joblib": "1.6.0",
+      "matplotlib": null,
+      "psutil": null,
+      "filelock": "4.6.1",
+      "torch": "2.8.0",
+      "sentence-transformers": "5.1.2",
+      "transformers": "4.57.1",
+      "huggingface-hub": "0.36.0"
+    }
+  },
+  "dimension": 384,
+  "input": "early title and body per review",
+  "seed": 42,
+  "frozen": true,
+  "aggregation": "mean of observed review embeddings, then L2; zero if all texts empty",
+  "long_text": "exact token chunks with token-count weighting",
+  "dtype": "float32",
+  "batch_reviews": 12,
+  "shard_size": 2048,
+  "pilot_products_per_category": 0,
+  "cpu_threads": 4
+}

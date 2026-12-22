@@ -1,0 +1,17 @@
+test_freeze_prediction_scoring_and_reporting (test_chain.MiniRun.test_freeze_prediction_scoring_and_reporting) ... ok
+test_both_raw_and_clipped_are_checked (test_freeze.FreezeTests.test_both_raw_and_clipped_are_checked) ... ok
+test_empty_file_empty_object_and_empty_inventory (test_freeze.FreezeTests.test_empty_file_empty_object_and_empty_inventory) ... ok
+test_missing_and_duplicate_rows (test_freeze.FreezeTests.test_missing_and_duplicate_rows) ... ok
+test_missing_freeze (test_freeze.FreezeTests.test_missing_freeze) ... ok
+test_no_model_passes_with_altered_bytes (test_freeze.FreezeTests.test_no_model_passes_with_altered_bytes) ... ok
+test_partial_or_fabricated_inventory (test_freeze.FreezeTests.test_partial_or_fabricated_inventory) ... ok
+test_valid_freeze_but_modified_predictions_stop_evaluation (test_freeze.FreezeTests.test_valid_freeze_but_modified_predictions_stop_evaluation) ... validation 1 replayed, maximum difference 0.0
+ok
+test_checkpoint_matches_measurement (test_pipeline.Pipeline.test_checkpoint_matches_measurement) ... ok
+test_paired_direction (test_pipeline.Pipeline.test_paired_direction) ... ok
+test_shared_parent_bootstrap (test_pipeline.Pipeline.test_shared_parent_bootstrap) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 5.904s
+
+OK

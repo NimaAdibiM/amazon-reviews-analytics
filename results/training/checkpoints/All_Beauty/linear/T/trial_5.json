@@ -1,0 +1,93 @@
+{
+  "trial": 5,
+  "params": {
+    "alpha": 5.870590616328634e-06,
+    "eta0": 0.0007957412573105527
+  },
+  "seed": 42,
+  "validation_mae": 0.14453642326743193,
+  "best_stage": 6,
+  "history": [
+    {
+      "stage": 1,
+      "train_raw_mae": 0.11992844600248852,
+      "validation_clipped_mae": 0.1497702235944423
+    },
+    {
+      "stage": 2,
+      "train_raw_mae": 0.12118369968546933,
+      "validation_clipped_mae": 0.14675248373219713
+    },
+    {
+      "stage": 3,
+      "train_raw_mae": 0.11571507987640575,
+      "validation_clipped_mae": 0.14929922709016655
+    },
+    {
+      "stage": 4,
+      "train_raw_mae": 0.11796613891578515,
+      "validation_clipped_mae": 0.14761315311127537
+    },
+    {
+      "stage": 5,
+      "train_raw_mae": 0.11473947943975221,
+      "validation_clipped_mae": 0.1474694177503914
+    },
+    {
+      "stage": 6,
+      "train_raw_mae": 0.11476828196957478,
+      "validation_clipped_mae": 0.14453642326743193
+    },
+    {
+      "stage": 7,
+      "train_raw_mae": 0.11509074759297523,
+      "validation_clipped_mae": 0.14522006727937742
+    },
+    {
+      "stage": 8,
+      "train_raw_mae": 0.11481217200060989,
+      "validation_clipped_mae": 0.14802706723526507
+    },
+    {
+      "stage": 9,
+      "train_raw_mae": 0.1143336942366879,
+      "validation_clipped_mae": 0.14693790999234882
+    },
+    {
+      "stage": 10,
+      "train_raw_mae": 0.11566197108635741,
+      "validation_clipped_mae": 0.14778049739813431
+    },
+    {
+      "stage": 11,
+      "train_raw_mae": 0.11457363381125348,
+      "validation_clipped_mae": 0.14714338238725683
+    },
+    {
+      "stage": 12,
+      "train_raw_mae": 0.1137610035468799,
+      "validation_clipped_mae": 0.14573078685834986
+    },
+    {
+      "stage": 13,
+      "train_raw_mae": 0.11703045331520098,
+      "validation_clipped_mae": 0.15062838988620667
+    },
+    {
+      "stage": 14,
+      "train_raw_mae": 0.11481132959620734,
+      "validation_clipped_mae": 0.14889194981697573
+    },
+    {
+      "stage": 15,
+      "train_raw_mae": 0.11305593713165489,
+      "validation_clipped_mae": 0.14787529651532438
+    },
+    {
+      "stage": 16,
+      "train_raw_mae": 0.11296467800573468,
+      "validation_clipped_mae": 0.1455733937758588
+    }
+  ],
+  "seconds": 0.14228379097767174
+}

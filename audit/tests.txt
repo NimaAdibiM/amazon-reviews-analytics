@@ -1,0 +1,38 @@
+test_freeze_prediction_scoring_and_reporting (test_chain.MiniRun.test_freeze_prediction_scoring_and_reporting) ... phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+<local-home>/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at <local-temp> because there was an issue with the default path (<local-home>/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Matplotlib is building the font cache; this may take a moment.
+phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+ok
+test_both_raw_and_clipped_are_checked (test_freeze.FreezeTests.test_both_raw_and_clipped_are_checked) ... ok
+test_empty_file_empty_object_and_empty_inventory (test_freeze.FreezeTests.test_empty_file_empty_object_and_empty_inventory) ... ok
+test_missing_and_duplicate_rows (test_freeze.FreezeTests.test_missing_and_duplicate_rows) ... ok
+test_missing_freeze (test_freeze.FreezeTests.test_missing_freeze) ... ok
+test_no_model_passes_with_altered_bytes (test_freeze.FreezeTests.test_no_model_passes_with_altered_bytes) ... ok
+test_partial_or_fabricated_inventory (test_freeze.FreezeTests.test_partial_or_fabricated_inventory) ... ok
+test_valid_freeze_but_modified_predictions_stop_evaluation (test_freeze.FreezeTests.test_valid_freeze_but_modified_predictions_stop_evaluation) ... phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+validation 1 replayed, maximum difference 0.0
+phase 3/e5_delivery/training/frozen.py:211: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(path,dtype={k:str for k in KEY},keep_default_na=False,float_precision="round_trip")
+ok
+test_checkpoint_matches_measurement (test_pipeline.Pipeline.test_checkpoint_matches_measurement) ... ok
+test_paired_direction (test_pipeline.Pipeline.test_paired_direction) ... ok
+test_shared_parent_bootstrap (test_pipeline.Pipeline.test_shared_parent_bootstrap) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 23.716s
+
+OK
