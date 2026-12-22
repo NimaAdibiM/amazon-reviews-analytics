@@ -1,0 +1,7 @@
+{
+  "trial": 2,
+  "model": "candidate_2.joblib",
+  "sha256": "bbfc77b14835760c52f5dd02e240dcad958a45438dfb5dbe5f36c7aa540686ce",
+  "validation_mae": 0.12421014458101336,
+  "best_stage": 91
+}

@@ -1,0 +1,83 @@
+{
+  "trial": 5,
+  "params": {
+    "alpha": 5.870590616328634e-06,
+    "eta0": 0.0007957412573105527
+  },
+  "seed": 42,
+  "validation_mae": 0.1391868750371844,
+  "best_stage": 13,
+  "history": [
+    {
+      "stage": 1,
+      "train_raw_mae": 0.12036999482401443,
+      "validation_clipped_mae": 0.14641162431157909
+    },
+    {
+      "stage": 2,
+      "train_raw_mae": 0.11897608332671031,
+      "validation_clipped_mae": 0.14087692318403866
+    },
+    {
+      "stage": 3,
+      "train_raw_mae": 0.11857046664822639,
+      "validation_clipped_mae": 0.13957105633233224
+    },
+    {
+      "stage": 4,
+      "train_raw_mae": 0.11852017367373867,
+      "validation_clipped_mae": 0.1391957216930542
+    },
+    {
+      "stage": 5,
+      "train_raw_mae": 0.11850513733395025,
+      "validation_clipped_mae": 0.13937998455577577
+    },
+    {
+      "stage": 6,
+      "train_raw_mae": 0.1185609966056903,
+      "validation_clipped_mae": 0.13936280256132688
+    },
+    {
+      "stage": 7,
+      "train_raw_mae": 0.11846782747760366,
+      "validation_clipped_mae": 0.13965853026601763
+    },
+    {
+      "stage": 8,
+      "train_raw_mae": 0.1184513970617613,
+      "validation_clipped_mae": 0.13931421113123096
+    },
+    {
+      "stage": 9,
+      "train_raw_mae": 0.11845800061088717,
+      "validation_clipped_mae": 0.1394409120993962
+    },
+    {
+      "stage": 10,
+      "train_raw_mae": 0.11843894552894826,
+      "validation_clipped_mae": 0.13944358876096347
+    },
+    {
+      "stage": 11,
+      "train_raw_mae": 0.11851810811201696,
+      "validation_clipped_mae": 0.13929782513905467
+    },
+    {
+      "stage": 12,
+      "train_raw_mae": 0.1184477025395556,
+      "validation_clipped_mae": 0.13924788748955172
+    },
+    {
+      "stage": 13,
+      "train_raw_mae": 0.11843705507595231,
+      "validation_clipped_mae": 0.1391868750371844
+    },
+    {
+      "stage": 14,
+      "train_raw_mae": 0.11852345656867343,
+      "validation_clipped_mae": 0.13983105867876547
+    }
+  ],
+  "seconds": 0.011587167013203725
+}

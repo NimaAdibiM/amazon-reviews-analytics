@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "replay": {
+    "freeze_sha256": "99fe0ed0771a4a99dc0fba6cf5a24e89f77361f9ae8223a979ca0c4928dd7d29",
+    "python": "3.12.12 (main, Feb 12 2026, 00:42:34) [Clang 21.1.4 ]",
+    "executable": "<local-python>",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "selections": 52,
+    "trained_models": 44,
+    "refit": false,
+    "stages": {
+      "validation": {
+        "rows": 888381,
+        "max_abs_difference": 0.0,
+        "sha256": "2348c1d967896029fb04dc465255bb2871a25f3f3c17fa3b0df26b08be0892d6"
+      },
+      "test": {
+        "rows": 342615,
+        "max_abs_difference": 0.0,
+        "sha256": "6e22ea80f743b77095bed04e3923e92b66879a66348e742f1dedeb9a9d05ab92"
+      }
+    },
+    "status": "passed"
+  },
+  "temporal_split": true,
+  "evaluation_sha256": "6de530f3775eb55b437a3125a01b25ce62391d69b2eb5c7cbc9f51860df084de"
+}
