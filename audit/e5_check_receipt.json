@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "4d95b58a367e1568c74d70c756e74dc4bb8e8b6e34726498b619e31f5411e40c",
+  "rows": 517707,
+  "shards": 255,
+  "dimensions": 384,
+  "zero_vectors": 0,
+  "checks": [
+    "shard hashes and receipts",
+    "unique complete keys",
+    "shape and dtype",
+    "finite values",
+    "L2 norm",
+    "missing text mask",
+    "split counts"
+  ],
+  "status": "passed"
+}

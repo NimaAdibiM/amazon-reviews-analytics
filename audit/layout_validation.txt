@@ -1,0 +1,38 @@
+Post-organization validation (recorded results, not a new real training run).
+
+test_freeze_prediction_scoring_and_reporting (test_chain.MiniRun.test_freeze_prediction_scoring_and_reporting) ... ok
+test_both_raw_and_clipped_are_checked (test_freeze.FreezeTests.test_both_raw_and_clipped_are_checked) ... ok
+test_empty_file_empty_object_and_empty_inventory (test_freeze.FreezeTests.test_empty_file_empty_object_and_empty_inventory) ... ok
+test_missing_and_duplicate_rows (test_freeze.FreezeTests.test_missing_and_duplicate_rows) ... ok
+test_missing_freeze (test_freeze.FreezeTests.test_missing_freeze) ... ok
+test_no_model_passes_with_altered_bytes (test_freeze.FreezeTests.test_no_model_passes_with_altered_bytes) ... ok
+test_partial_or_fabricated_inventory (test_freeze.FreezeTests.test_partial_or_fabricated_inventory) ... ok
+test_valid_freeze_but_modified_predictions_stop_evaluation (test_freeze.FreezeTests.test_valid_freeze_but_modified_predictions_stop_evaluation) ... validation 1 replayed, maximum difference 0.0
+ok
+test_fresh_run_accepts_current_source_hash (test_layout_integrity.LayoutIntegrityTests.test_fresh_run_accepts_current_source_hash) ... ok
+test_modified_recorded_code_is_rejected (test_layout_integrity.LayoutIntegrityTests.test_modified_recorded_code_is_rejected) ... ok
+test_modified_relocated_code_is_rejected (test_layout_integrity.LayoutIntegrityTests.test_modified_relocated_code_is_rejected) ... ok
+test_recorded_and_relocated_sources_match (test_layout_integrity.LayoutIntegrityTests.test_recorded_and_relocated_sources_match) ... ok
+test_checkpoint_matches_measurement (test_pipeline.Pipeline.test_checkpoint_matches_measurement) ... ok
+test_paired_direction (test_pipeline.Pipeline.test_paired_direction) ... ok
+test_shared_parent_bootstrap (test_pipeline.Pipeline.test_shared_parent_bootstrap) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 4.110s
+
+OK
+
+
+PASS: frozen hashes, schema, all 352 trials, 44 winners, temporal/parent split and all prediction keys.
+PASS: 156 raw/clipped benchmark rows independently recomputed from exact labels.
+This check does not load frozen estimators or claim a new full replay.
+
+
+PASS: all three matrix archive parts, full archive SHA-256, 36 matrix/key files match the original manifest.
+PASS: relocated input validation: all 36 actual cache files, source hashes, 4 schemas, split membership and E5 dimension.
+
+
+PASS temporal split, parent isolation and input hashes
+PASS 01_prepare_inputs
+
+The full estimator replay was not repeated: archived environment is macOS arm64 with different package versions. The classical matrices archive member list was inspected from the verified final part and manifest.

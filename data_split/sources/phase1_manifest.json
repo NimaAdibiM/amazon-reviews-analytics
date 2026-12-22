@@ -1,0 +1,856 @@
+{
+  "status": "complete",
+  "stage": "done",
+  "started_utc": "2026-11-08T13:20:20.897859+00:00",
+  "run_id": "95c307f5276545eb8c19417ca1dd99c0",
+  "mode": "full",
+  "active_input": null,
+  "processed_inputs": [
+    {
+      "category": "All_Beauty",
+      "role": "reviews",
+      "counts": {
+        "lines": 701528,
+        "objects": 701528
+      },
+      "scanned_content_sha256": "36ca7c48440a8247b2dca0174d095238422b506a8a80c114dca722b7715f1c94"
+    },
+    {
+      "category": "All_Beauty",
+      "role": "metadata",
+      "counts": {
+        "lines": 112590,
+        "objects": 112590
+      },
+      "scanned_content_sha256": "1cfbdf6d2ccf9c3ac52a4508b15f31f8f340508a245b65c3e3b5f461e06e97ef"
+    },
+    {
+      "category": "Appliances",
+      "role": "reviews",
+      "counts": {
+        "lines": 2128605,
+        "objects": 2128605
+      },
+      "scanned_content_sha256": "d9dd03aa9be0c8e6fea66d8ce99a7e5b359e272d6323186c1aa80f6d36af1dab"
+    },
+    {
+      "category": "Appliances",
+      "role": "metadata",
+      "counts": {
+        "lines": 94327,
+        "objects": 94327
+      },
+      "scanned_content_sha256": "b25ae892af7bc452c4a54b7e4fee52f4c3e9adf058768ca3cb07ecb8d328b41e"
+    },
+    {
+      "category": "Beauty_and_Personal_Care",
+      "role": "reviews",
+      "counts": {
+        "lines": 23911390,
+        "objects": 23911390
+      },
+      "scanned_content_sha256": "24f139d51014f50c052b69bdf5ca95e2e2656e80aabda2da3fdad29bb1931a53"
+    },
+    {
+      "category": "Beauty_and_Personal_Care",
+      "role": "metadata",
+      "counts": {
+        "lines": 1028914,
+        "objects": 1028914
+      },
+      "scanned_content_sha256": "c8a69eba6579f1a3a2b6d6d564846f3c59839d0c859ff180a63a97a245c3bec2"
+    },
+    {
+      "category": "Electronics",
+      "role": "reviews",
+      "counts": {
+        "lines": 43886944,
+        "objects": 43886944
+      },
+      "scanned_content_sha256": "bf11cf9c94c23ead7d3ffb174d18231fad8fcd76e72ad167f538a5599a38de8e"
+    },
+    {
+      "category": "Electronics",
+      "role": "metadata",
+      "counts": {
+        "lines": 1610012,
+        "objects": 1610012
+      },
+      "scanned_content_sha256": "5eb4dabd539586c49654297319ef178b62a2fe8e43108376feda125f04455d93"
+    }
+  ],
+  "inputs": {
+    "All_Beauty": {
+      "reviews": {
+        "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\All_Beauty.jsonl.gz",
+        "compressed": true,
+        "stored_bytes": 94441517,
+        "mtime_ns": 1793508511393917000,
+        "scanned_decoded_bytes": 326611506,
+        "scanned_content_sha256": "36ca7c48440a8247b2dca0174d095238422b506a8a80c114dca722b7715f1c94",
+        "stored_file_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+        "scan_limit": null,
+        "eof_verified": true,
+        "line_unit": "physical lines in decompressed stream",
+        "excluded_from_parsed_objects": 0,
+        "counts": {
+          "lines": 701528,
+          "objects": 701528
+        }
+      },
+      "metadata": {
+        "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\meta_All_Beauty.jsonl.gz",
+        "compressed": true,
+        "stored_bytes": 39871253,
+        "mtime_ns": 1793507357194850300,
+        "scanned_decoded_bytes": 212990142,
+        "scanned_content_sha256": "1cfbdf6d2ccf9c3ac52a4508b15f31f8f340508a245b65c3e3b5f461e06e97ef",
+        "stored_file_sha256": "51f8255c2794afd60e274c10d3e2d09dc1f671eba4ba35f74f748d8631216d05",
+        "scan_limit": null,
+        "eof_verified": true,
+        "line_unit": "physical lines in decompressed stream",
+        "excluded_from_parsed_objects": 0,
+        "counts": {
+          "lines": 112590,
+          "objects": 112590
+        }
+      }
+    },
+    "Appliances": {
+      "reviews": {
+        "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\Appliances.jsonl.gz",
+        "compressed": true,
+        "stored_bytes": 270209794,
+        "mtime_ns": 1793341174347931200,
+        "scanned_decoded_bytes": 929451412,
+        "scanned_content_sha256": "d9dd03aa9be0c8e6fea66d8ce99a7e5b359e272d6323186c1aa80f6d36af1dab",
+        "stored_file_sha256": "150f209befceaa6f837abc997065b2d251034bbbda19bebc4ad56dac779730c2",
+        "scan_limit": null,
+        "eof_verified": true,
+        "line_unit": "physical lines in decompressed stream",
+        "excluded_from_parsed_objects": 0,
+        "counts": {
+          "lines": 2128605,
+          "objects": 2128605
+        }
+      },
+      "metadata": {
+        "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\meta_Appliances.jsonl.gz",
+        "compressed": true,
+        "stored_bytes": 66406659,
+        "mtime_ns": 1793341161159737200,
+        "scanned_decoded_bytes": 285298475,
+        "scanned_content_sha256": "b25ae892af7bc452c4a54b7e4fee52f4c3e9adf058768ca3cb07ecb8d328b41e",
+        "stored_file_sha256": "5a94cffb9ec3be23e42b99643fcab5f48160b3c7a53835451c4457aadcdf9365",
+        "scan_limit": null,
+        "eof_verified": true,
+        "line_unit": "physical lines in decompressed stream",
+        "excluded_from_parsed_objects": 0,
+        "counts": {
+          "lines": 94327,
+          "objects": 94327
+        }
+      }
+    },
+    "Beauty_and_Personal_Care": {
+      "reviews": {
+        "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\Beauty_and_Personal_Care.jsonl.gz",
+        "compressed": true,
+        "stored_bytes": 2960355713,
+        "mtime_ns": 1793067699315208100,
+        "scanned_decoded_bytes": 11021458876,
+        "scanned_content_sha256": "24f139d51014f50c052b69bdf5ca95e2e2656e80aabda2da3fdad29bb1931a53",
+        "stored_file_sha256": "137f8d472285fbe03f7de1ee147c06f48095607f29557361f55850844262f151",
+        "scan_limit": null,
+        "eof_verified": true,
+        "line_unit": "physical lines in decompressed stream",
+        "excluded_from_parsed_objects": 0,
+        "counts": {
+          "lines": 23911390,
+          "objects": 23911390
+        }
+      },
+      "metadata": {
+        "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\meta_Beauty_and_Personal_Care.jsonl.gz",
+        "compressed": true,
+        "stored_bytes": 711243207,
+        "mtime_ns": 1793507915176683000,
+        "scanned_decoded_bytes": 2835194976,
+        "scanned_content_sha256": "c8a69eba6579f1a3a2b6d6d564846f3c59839d0c859ff180a63a97a245c3bec2",
+        "stored_file_sha256": "9b5ff26c24368f8844637e01f6c3190e00933a776d36afb4ae00b5074b1375c0",
+        "scan_limit": null,
+        "eof_verified": true,
+        "line_unit": "physical lines in decompressed stream",
+        "excluded_from_parsed_objects": 0,
+        "counts": {
+          "lines": 1028914,
+          "objects": 1028914
+        }
+      }
+    },
+    "Electronics": {
+      "reviews": {
+        "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\Electronics.jsonl.gz",
+        "compressed": true,
+        "stored_bytes": 6474438619,
+        "mtime_ns": 1793063959098369900,
+        "scanned_decoded_bytes": 22616233652,
+        "scanned_content_sha256": "bf11cf9c94c23ead7d3ffb174d18231fad8fcd76e72ad167f538a5599a38de8e",
+        "stored_file_sha256": "17b2c5f3736d4c0cb874859076436ebd4513f4c2396c528440a63204084e6a28",
+        "scan_limit": null,
+        "eof_verified": true,
+        "line_unit": "physical lines in decompressed stream",
+        "excluded_from_parsed_objects": 0,
+        "counts": {
+          "lines": 43886944,
+          "objects": 43886944
+        }
+      },
+      "metadata": {
+        "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\meta_Electronics.jsonl.gz",
+        "compressed": true,
+        "stored_bytes": 1312900427,
+        "mtime_ns": 1793084904997508400,
+        "scanned_decoded_bytes": 5246144134,
+        "scanned_content_sha256": "5eb4dabd539586c49654297319ef178b62a2fe8e43108376feda125f04455d93",
+        "stored_file_sha256": "a4a196a1c8e443e0942d8a5c79b5a5d2d68e29d483f2badec1126690b4b2790d",
+        "scan_limit": null,
+        "eof_verified": true,
+        "line_unit": "physical lines in decompressed stream",
+        "excluded_from_parsed_objects": 0,
+        "counts": {
+          "lines": 1610012,
+          "objects": 1610012
+        }
+      }
+    }
+  },
+  "scope": "entire_supplied_dataset_files",
+  "input_role_contract": {
+    "requirement": "E02",
+    "categories": [
+      "All_Beauty",
+      "Appliances",
+      "Beauty_and_Personal_Care",
+      "Electronics"
+    ],
+    "role_count": 8,
+    "policy": "official filename stem or explicit override",
+    "override_configured": false,
+    "roles": {
+      "All_Beauty": {
+        "reviews": {
+          "basename": "All_Beauty.jsonl.gz",
+          "expected_stem": "All_Beauty",
+          "matches_official_stem": true,
+          "noncanonical_override_used": false,
+          "note": "Filename agreement is not independent source authenticity evidence."
+        },
+        "metadata": {
+          "basename": "meta_All_Beauty.jsonl.gz",
+          "expected_stem": "meta_All_Beauty",
+          "matches_official_stem": true,
+          "noncanonical_override_used": false,
+          "note": "Filename agreement is not independent source authenticity evidence."
+        }
+      },
+      "Appliances": {
+        "reviews": {
+          "basename": "Appliances.jsonl.gz",
+          "expected_stem": "Appliances",
+          "matches_official_stem": true,
+          "noncanonical_override_used": false,
+          "note": "Filename agreement is not independent source authenticity evidence."
+        },
+        "metadata": {
+          "basename": "meta_Appliances.jsonl.gz",
+          "expected_stem": "meta_Appliances",
+          "matches_official_stem": true,
+          "noncanonical_override_used": false,
+          "note": "Filename agreement is not independent source authenticity evidence."
+        }
+      },
+      "Beauty_and_Personal_Care": {
+        "reviews": {
+          "basename": "Beauty_and_Personal_Care.jsonl.gz",
+          "expected_stem": "Beauty_and_Personal_Care",
+          "matches_official_stem": true,
+          "noncanonical_override_used": false,
+          "note": "Filename agreement is not independent source authenticity evidence."
+        },
+        "metadata": {
+          "basename": "meta_Beauty_and_Personal_Care.jsonl.gz",
+          "expected_stem": "meta_Beauty_and_Personal_Care",
+          "matches_official_stem": true,
+          "noncanonical_override_used": false,
+          "note": "Filename agreement is not independent source authenticity evidence."
+        }
+      },
+      "Electronics": {
+        "reviews": {
+          "basename": "Electronics.jsonl.gz",
+          "expected_stem": "Electronics",
+          "matches_official_stem": true,
+          "noncanonical_override_used": false,
+          "note": "Filename agreement is not independent source authenticity evidence."
+        },
+        "metadata": {
+          "basename": "meta_Electronics.jsonl.gz",
+          "expected_stem": "meta_Electronics",
+          "matches_official_stem": true,
+          "noncanonical_override_used": false,
+          "note": "Filename agreement is not independent source authenticity evidence."
+        }
+      }
+    },
+    "all_names_match": true,
+    "identity_verified_by_source_bytes": false
+  },
+  "research_contract": {
+    "requirement": "E01",
+    "version": "1.0.0",
+    "filename": "RESEARCH_CONTRACT_E01.json",
+    "source_card_sha256": "60543132e34b2a480a5bde042cb512eff37a8d42164618bf4c9726b0133b8ddf",
+    "phase1_is_descriptive": true
+  },
+  "timestamp_unit": "ms",
+  "config_sha256": "cab6665556b5534362dd99b7b2001538c4323748010effb7a6222faacface690",
+  "config_path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\reports\\phase1\\eda_all_runs\\20261108T131934Z_6e74f578\\RUNNER_CONFIG.json",
+  "input_role": "dataset",
+  "review_file_names": {
+    "Electronics": "Electronics.jsonl.gz",
+    "Beauty_and_Personal_Care": "Beauty_and_Personal_Care.jsonl.gz",
+    "Appliances": "Appliances.jsonl.gz",
+    "All_Beauty": "All_Beauty.jsonl.gz"
+  },
+  "source_provenance_as_configured": {
+    "dataset": "Amazon Reviews 2023",
+    "reference": "Q01-Q25 completed four-category archive"
+  },
+  "code_versions": {
+    "eda": "0.1.0",
+    "structure": "1.26.0-s25-s26",
+    "quality": "1.0.26-q01-through-q25-structure-integration"
+  },
+  "code_sha256": {
+    "eda/__init__.py": "0a95e2de31a5c76dd1bd1c94ee2cad38c66b9eca5d5b0e32a1f4bc9693f50095",
+    "eda/__main__.py": "326cf6802cbf8ba7a4236cc70049bf2f47f2fcb19479efaf97f4c77e272bdd50",
+    "eda/artifacts.py": "cbfc78445b9ad7bf910b9b5bc43877064d2632e0fc095347bf442495d8f4e482",
+    "eda/exact_numeric.py": "c232112c8d60a8bae55c90bc361138b017395b2abbdcd511c6f433b0e79814fb",
+    "eda/index.py": "d3f49711c24ca30c025f92b0ad05eacf74d9f488f652d4210dfd6c32c6324673",
+    "eda/input_data.py": "1875fb39a1c3391181229a8c4f1ac4bbf25cc2eb41c63b059b749491466b1c86",
+    "eda/input_roles.py": "e40ee34796518dc88cd2bbe10361a9e0ef29ad8acc5ec6e927dfbac531d310c3",
+    "eda/multivariate.py": "35b47c5c3f9b10077fd9ffa230e2a9d60c8b2fa54b725806755a5a944b1ea477",
+    "eda/plots.py": "e078459f72c158107b4209e25ebf94f698d9c974fa99e510f63b73d4a0811dec",
+    "eda/precision_report.py": "4edbc452a07e5d5385c9641815c6bc2ca65cbd900d45ad2af6c26bd41628b803",
+    "eda/products.py": "b573c3152fb04ae1a5f8e0ca3afed74e973c026b258528a30c94fd34116aab41",
+    "eda/quality_link.py": "ec17de2a06f924f68c45e1973d9ee4a33253b693b256fe589570419615a8a0b3",
+    "eda/report.py": "68cbccd25bdc54f107a68eba366529206148762fcdffff9249241891c2383bed",
+    "eda/research_contract.py": "1837ad2b8cd1a7db774f42bdc815418371c53853bbaa18d5defcacdc09ae13ce",
+    "eda/split_design.py": "40ac74d8247e8fc0baf834659654d418a3229bd1c6458e16e12fed47fc10e1a3",
+    "eda/stats.py": "e261cb8e58e813b5e2dc1fe4a4fa1ed1efe5520a1c7e1aea3ee52c2e6b3fa144",
+    "eda/text_characteristics.py": "b9e67fa8463ce6974b5a7af26d600defbe0161ce94e15b76716452d6739c6955",
+    "eda/univariate.py": "e5a0b455dbe62d5d39a585a25d6119971c5ede609ad14aee67e6309a9332a35e",
+    "eda/univariate_advanced.py": "5c1eb34dbeefecdcb22e3148f204f7062105b08240fb021e134eb4a4d3fe59f4",
+    "quality_audit.py": "afe1469886ba866ad4c947c16d4ccd4cfaf453a0693e683e46e25200d0852c10",
+    "structure_audit.py": "1f477712764120493ad87ced151b3bd371dd30519928f4b32b7021a30ded9e7f",
+    "PROJECT_CARD.md": "60543132e34b2a480a5bde042cb512eff37a8d42164618bf4c9726b0133b8ddf",
+    "RESEARCH_CONTRACT_E01.json": "b50605216564e6f4758a661c701c5f81bc605218f4cf97daf9c35b70e5521a82"
+  },
+  "runtime": {
+    "python": "3.13.16",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "matplotlib": "3.10.8"
+  },
+  "sequence_status": "provisional",
+  "sampling": {
+    "seed": 1729,
+    "product_cap_per_primary_category": 0,
+    "raw_statistics": "no subsampling within scanned scope"
+  },
+  "exactness": {
+    "integer_counts": "exact for defined scanned populations",
+    "numeric_moments": "floating-point population summaries",
+    "log_quantiles": "legacy approximate bin bounds unchanged",
+    "exact_numeric": "SQLite on-disk frequencies for valid IEEE754-representable values; nearest rank",
+    "exact_outliers": "Tukey 1.5*IQR from exact nearest-rank Q1/Q3; strict outside",
+    "exact_nonrepresentable": "explicitly withheld rather than rounding"
+  },
+  "provisional_decisions": [
+    "Candidate versions are distinct canonical objects with matching usable user, raw parent, raw epoch; not proof of duplicate identity.",
+    "Main conflict policy: exclude; the other policy is a sensitivity analysis.",
+    "Entire supplied files bound observation; no approved temporal split or reliable follow-up cutoff.",
+    "Nonblank text is optional; descriptor syntax does not prove media accessibility.",
+    "Full means entire local supplied files, not proof of upstream release equality."
+  ],
+  "disk_plan": {
+    "mode": "full",
+    "physical_line_limit_per_file": null,
+    "stored_input_bytes": 11929867189,
+    "expected_input_records_user_supplied": null,
+    "heuristic_scratch_bytes": null,
+    "formula": "4 * stored input bytes + 640 * expected total records; planning heuristic, NOT a bound",
+    "enforced_free_space_floor_bytes": 21474836480,
+    "initial_free_bytes": 140493910016,
+    "warning": "Planning heuristic only. Exact numeric frequency B-tree adds disk writes and sorting work. Cannot bound compression, cardinality, key width, SQLite temporary space or runtime. Pilot a representative subset, monitor free space, and reserve additional headroom.",
+    "complexity": "one sequential raw parse per input; SQLite B-tree insert/sort typically O(R log R + P log P); sequential product/sequence aggregation; no global row list"
+  },
+  "resource_observations": {
+    "status": "sampled_at_input_boundaries_only",
+    "unit": "bytes",
+    "observations": [
+      {
+        "category": "All_Beauty",
+        "role": "reviews",
+        "sqlite_main_file_bytes": 381554688,
+        "free_disk_bytes": 140110573568,
+        "parsed_objects_in_input": 701528
+      },
+      {
+        "category": "All_Beauty",
+        "role": "metadata",
+        "sqlite_main_file_bytes": 487976960,
+        "free_disk_bytes": 140004057088,
+        "parsed_objects_in_input": 112590
+      },
+      {
+        "category": "Appliances",
+        "role": "reviews",
+        "sqlite_main_file_bytes": 1613377536,
+        "free_disk_bytes": 138870718464,
+        "parsed_objects_in_input": 2128605
+      },
+      {
+        "category": "Appliances",
+        "role": "metadata",
+        "sqlite_main_file_bytes": 1771679744,
+        "free_disk_bytes": 138712449024,
+        "parsed_objects_in_input": 94327
+      },
+      {
+        "category": "Beauty_and_Personal_Care",
+        "role": "reviews",
+        "sqlite_main_file_bytes": 14872084480,
+        "free_disk_bytes": 125728403456,
+        "parsed_objects_in_input": 23911390
+      },
+      {
+        "category": "Beauty_and_Personal_Care",
+        "role": "metadata",
+        "sqlite_main_file_bytes": 16473055232,
+        "free_disk_bytes": 124126302208,
+        "parsed_objects_in_input": 1028914
+      },
+      {
+        "category": "Electronics",
+        "role": "reviews",
+        "sqlite_main_file_bytes": 41030066176,
+        "free_disk_bytes": 99449991168,
+        "parsed_objects_in_input": 43886944
+      },
+      {
+        "category": "Electronics",
+        "role": "metadata",
+        "sqlite_main_file_bytes": 43875352576,
+        "free_disk_bytes": 96555544576,
+        "parsed_objects_in_input": 1610012
+      }
+    ],
+    "warning": "Not a peak-RSS or total-scratch-space upper bound; pilot and instrument real run."
+  },
+  "quality_evidence": {
+    "status": "matched_all_inputs_and_metric_definitions",
+    "format": "zip",
+    "source": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\phase1_eda_delivery\\QUALITY_REFERENCE_Q01_Q25.zip",
+    "source_sha256": "f07e1edb43c1e7fcb5a9b1c382a9930701f9a083b86142409abc281f34079228",
+    "reused_metrics": [
+      "Q11",
+      "Q13",
+      "Q14",
+      "Q22"
+    ],
+    "by_category": {
+      "All_Beauty": {
+        "status": "checked",
+        "failures": [],
+        "quality_summary_sha256": "97e0a56381158de2e07c04d65d66dfbed9a8f878934061ffb46c4409d226341f",
+        "checked_metric_count": 17,
+        "checks": {
+          "Q11_valid_rating": {
+            "quality": 701528,
+            "eda": 701528,
+            "match": true
+          },
+          "Q11_star_1": {
+            "quality": 102080,
+            "eda": 102080,
+            "match": true
+          },
+          "Q11_star_2": {
+            "quality": 43034,
+            "eda": 43034,
+            "match": true
+          },
+          "Q11_star_3": {
+            "quality": 56307,
+            "eda": 56307,
+            "match": true
+          },
+          "Q11_star_4": {
+            "quality": 79381,
+            "eda": 79381,
+            "match": true
+          },
+          "Q11_star_5": {
+            "quality": 420726,
+            "eda": 420726,
+            "match": true
+          },
+          "Q13_valid_timestamp": {
+            "quality": 701528,
+            "eda": 701528,
+            "match": true
+          },
+          "Q22_body": {
+            "quality": 700808,
+            "eda": 700808,
+            "match": true
+          },
+          "Q22_title": {
+            "quality": 701528,
+            "eda": 701528,
+            "match": true
+          },
+          "Q22_any_text": {
+            "quality": 701528,
+            "eda": 701528,
+            "match": true
+          },
+          "Q22_review_image_url": {
+            "quality": 59684,
+            "eda": 59684,
+            "match": true
+          },
+          "Q14_valid_price": {
+            "quality": 17704,
+            "eda": 17704,
+            "match": true
+          },
+          "Q22_product_image": {
+            "quality": 112590,
+            "eda": 112590,
+            "match": true
+          },
+          "Q22_body_all_strings": {
+            "quality": 701528,
+            "eda": 701528,
+            "match": true
+          },
+          "Q22_body_nonblank": {
+            "quality": 700808,
+            "eda": 700808,
+            "match": true
+          },
+          "Q23_short_nonblank": {
+            "quality": 71470,
+            "eda": 71470,
+            "match": true
+          },
+          "Q23_long_all_strings": {
+            "quality": 6,
+            "eda": 6,
+            "match": true
+          }
+        }
+      },
+      "Appliances": {
+        "status": "checked",
+        "failures": [],
+        "quality_summary_sha256": "fe99f1c83ae1cf461d5c8231a1d9f4eea61e990e9f825ea47e9d62064dce4e03",
+        "checked_metric_count": 17,
+        "checks": {
+          "Q11_valid_rating": {
+            "quality": 2128605,
+            "eda": 2128605,
+            "match": true
+          },
+          "Q11_star_1": {
+            "quality": 250453,
+            "eda": 250453,
+            "match": true
+          },
+          "Q11_star_2": {
+            "quality": 79664,
+            "eda": 79664,
+            "match": true
+          },
+          "Q11_star_3": {
+            "quality": 104047,
+            "eda": 104047,
+            "match": true
+          },
+          "Q11_star_4": {
+            "quality": 208216,
+            "eda": 208216,
+            "match": true
+          },
+          "Q11_star_5": {
+            "quality": 1486225,
+            "eda": 1486225,
+            "match": true
+          },
+          "Q13_valid_timestamp": {
+            "quality": 2128605,
+            "eda": 2128605,
+            "match": true
+          },
+          "Q22_body": {
+            "quality": 2126540,
+            "eda": 2126540,
+            "match": true
+          },
+          "Q22_title": {
+            "quality": 2128605,
+            "eda": 2128605,
+            "match": true
+          },
+          "Q22_any_text": {
+            "quality": 2128605,
+            "eda": 2128605,
+            "match": true
+          },
+          "Q22_review_image_url": {
+            "quality": 84949,
+            "eda": 84949,
+            "match": true
+          },
+          "Q14_valid_price": {
+            "quality": 46726,
+            "eda": 46726,
+            "match": true
+          },
+          "Q22_product_image": {
+            "quality": 94326,
+            "eda": 94326,
+            "match": true
+          },
+          "Q22_body_all_strings": {
+            "quality": 2128605,
+            "eda": 2128605,
+            "match": true
+          },
+          "Q22_body_nonblank": {
+            "quality": 2126540,
+            "eda": 2126540,
+            "match": true
+          },
+          "Q23_short_nonblank": {
+            "quality": 263279,
+            "eda": 263279,
+            "match": true
+          },
+          "Q23_long_all_strings": {
+            "quality": 39,
+            "eda": 39,
+            "match": true
+          }
+        }
+      },
+      "Beauty_and_Personal_Care": {
+        "status": "checked",
+        "failures": [],
+        "quality_summary_sha256": "cb0db2eea00802f5069f7508c89b7a70f3263012793e88f00c1c9e97db1becc7",
+        "checked_metric_count": 17,
+        "checks": {
+          "Q11_valid_rating": {
+            "quality": 23911390,
+            "eda": 23911390,
+            "match": true
+          },
+          "Q11_star_1": {
+            "quality": 2840878,
+            "eda": 2840878,
+            "match": true
+          },
+          "Q11_star_2": {
+            "quality": 1275031,
+            "eda": 1275031,
+            "match": true
+          },
+          "Q11_star_3": {
+            "quality": 1715821,
+            "eda": 1715821,
+            "match": true
+          },
+          "Q11_star_4": {
+            "quality": 2616444,
+            "eda": 2616444,
+            "match": true
+          },
+          "Q11_star_5": {
+            "quality": 15463216,
+            "eda": 15463216,
+            "match": true
+          },
+          "Q13_valid_timestamp": {
+            "quality": 23911390,
+            "eda": 23911390,
+            "match": true
+          },
+          "Q22_body": {
+            "quality": 23874796,
+            "eda": 23874796,
+            "match": true
+          },
+          "Q22_title": {
+            "quality": 23911390,
+            "eda": 23911390,
+            "match": true
+          },
+          "Q22_any_text": {
+            "quality": 23911390,
+            "eda": 23911390,
+            "match": true
+          },
+          "Q22_review_image_url": {
+            "quality": 1696925,
+            "eda": 1696925,
+            "match": true
+          },
+          "Q14_valid_price": {
+            "quality": 380597,
+            "eda": 380597,
+            "match": true
+          },
+          "Q22_product_image": {
+            "quality": 1028834,
+            "eda": 1028834,
+            "match": true
+          },
+          "Q22_body_all_strings": {
+            "quality": 23911390,
+            "eda": 23911390,
+            "match": true
+          },
+          "Q22_body_nonblank": {
+            "quality": 23874796,
+            "eda": 23874796,
+            "match": true
+          },
+          "Q23_short_nonblank": {
+            "quality": 2391940,
+            "eda": 2391940,
+            "match": true
+          },
+          "Q23_long_all_strings": {
+            "quality": 184,
+            "eda": 184,
+            "match": true
+          }
+        }
+      },
+      "Electronics": {
+        "status": "checked",
+        "failures": [],
+        "quality_summary_sha256": "49b8d833a989e2023c9256dada929db74106db307b203ea223a9be3419c62bb9",
+        "checked_metric_count": 17,
+        "checks": {
+          "Q11_valid_rating": {
+            "quality": 43886942,
+            "eda": 43886942,
+            "match": true
+          },
+          "Q11_star_1": {
+            "quality": 5358800,
+            "eda": 5358800,
+            "match": true
+          },
+          "Q11_star_2": {
+            "quality": 2257604,
+            "eda": 2257604,
+            "match": true
+          },
+          "Q11_star_3": {
+            "quality": 2883065,
+            "eda": 2883065,
+            "match": true
+          },
+          "Q11_star_4": {
+            "quality": 5557725,
+            "eda": 5557725,
+            "match": true
+          },
+          "Q11_star_5": {
+            "quality": 27829748,
+            "eda": 27829748,
+            "match": true
+          },
+          "Q13_valid_timestamp": {
+            "quality": 43886944,
+            "eda": 43886944,
+            "match": true
+          },
+          "Q22_body": {
+            "quality": 43845751,
+            "eda": 43845751,
+            "match": true
+          },
+          "Q22_title": {
+            "quality": 43886942,
+            "eda": 43886942,
+            "match": true
+          },
+          "Q22_any_text": {
+            "quality": 43886944,
+            "eda": 43886944,
+            "match": true
+          },
+          "Q22_review_image_url": {
+            "quality": 2023745,
+            "eda": 2023745,
+            "match": true
+          },
+          "Q14_valid_price": {
+            "quality": 526449,
+            "eda": 526449,
+            "match": true
+          },
+          "Q22_product_image": {
+            "quality": 1609643,
+            "eda": 1609643,
+            "match": true
+          },
+          "Q22_body_all_strings": {
+            "quality": 43886944,
+            "eda": 43886944,
+            "match": true
+          },
+          "Q22_body_nonblank": {
+            "quality": 43845751,
+            "eda": 43845751,
+            "match": true
+          },
+          "Q23_short_nonblank": {
+            "quality": 4428773,
+            "eda": 4428773,
+            "match": true
+          },
+          "Q23_long_all_strings": {
+            "quality": 3324,
+            "eda": 3324,
+            "match": true
+          }
+        }
+      }
+    },
+    "limitations": [
+      "A matched quality summary only proves consistency with the scanned local input, not authenticity of upstream download.",
+      "Snapshot fields cannot be asserted to have existed at the fifth review."
+    ],
+    "note": "Q summary fields were verified against the identical complete local source bytes; not an independent raw scan."
+  },
+  "sqlite_bytes_before_cleanup": 49488027648,
+  "completed_utc": "2026-11-08T23:12:55.984185+00:00",
+  "elapsed_seconds": 35554.207
+}

@@ -1,0 +1,2237 @@
+{
+  "scope": "entire_supplied_dataset_files",
+  "status": "computed",
+  "unit": "one globally unique product assigned to one primary category",
+  "policy_comparison": {
+    "All_Beauty": {
+      "primary_category": "All_Beauty",
+      "exclude_eligible_products": 8370,
+      "retain_eligible_products": 8370,
+      "newly_included_when_retaining": 0,
+      "candidate_event_groups": 1,
+      "ties_excluded_in_both": 3,
+      "exclude_mean_future_low_share": 0.18806451612903136,
+      "retain_mean_future_low_share": 0.18806451612903136,
+      "unpaired_population_mean_difference": 0.0,
+      "exclusive_category_sensitivity": {
+        "included_products": 8370,
+        "excluded_overlap_products": 0,
+        "future_low_share": {
+          "total": 8370,
+          "valid": 8370,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.0,
+              "upper": 0.0,
+              "numerator": 2347,
+              "denominator": 8370,
+              "fraction": 0.2804062126642772
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.1,
+              "numerator": 2128,
+              "denominator": 8370,
+              "fraction": 0.25424133811230587
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.2,
+              "numerator": 1483,
+              "denominator": 8370,
+              "fraction": 0.1771804062126643
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.3,
+              "numerator": 954,
+              "denominator": 8370,
+              "fraction": 0.11397849462365592
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.4,
+              "numerator": 578,
+              "denominator": 8370,
+              "fraction": 0.06905615292712067
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.5,
+              "numerator": 345,
+              "denominator": 8370,
+              "fraction": 0.04121863799283154
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.6,
+              "numerator": 236,
+              "denominator": 8370,
+              "fraction": 0.028195937873357228
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.7,
+              "numerator": 138,
+              "denominator": 8370,
+              "fraction": 0.016487455197132617
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.8,
+              "numerator": 103,
+              "denominator": 8370,
+              "fraction": 0.012305854241338112
+            },
+            {
+              "lower": 0.9,
+              "upper": 0.9,
+              "numerator": 38,
+              "denominator": 8370,
+              "fraction": 0.004540023894862605
+            },
+            {
+              "lower": 1.0,
+              "upper": 1.0,
+              "numerator": 20,
+              "denominator": 8370,
+              "fraction": 0.0023894862604540022
+            }
+          ],
+          "bin_rule": "discrete",
+          "zero": {
+            "numerator": 2347,
+            "denominator": 8370,
+            "fraction": 0.2804062126642772
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.1,
+              0.1
+            ],
+            "p75": [
+              0.3,
+              0.3
+            ],
+            "p95": [
+              0.6,
+              0.6
+            ]
+          },
+          "iqr_bounds": [
+            0.3,
+            0.3
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "mean": 0.18806451612903136,
+          "population_sd": 0.19505158009155302,
+          "moment_status": "ok",
+          "skewness_population": 1.3408305548283124,
+          "excess_kurtosis_population": 1.6898532812637184,
+          "modal_bin_count": 2347,
+          "above_p95_count_bounds": [
+            299,
+            299
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "maturity_days": {
+          "total": 8370,
+          "valid": 8370,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 1,
+              "upper": 2,
+              "numerator": 4,
+              "denominator": 8370,
+              "fraction": 0.00047789725209080046
+            },
+            {
+              "lower": 2,
+              "upper": 4,
+              "numerator": 18,
+              "denominator": 8370,
+              "fraction": 0.002150537634408602
+            },
+            {
+              "lower": 4,
+              "upper": 8,
+              "numerator": 59,
+              "denominator": 8370,
+              "fraction": 0.007048984468339307
+            },
+            {
+              "lower": 8,
+              "upper": 16,
+              "numerator": 153,
+              "denominator": 8370,
+              "fraction": 0.01827956989247312
+            },
+            {
+              "lower": 16,
+              "upper": 32,
+              "numerator": 440,
+              "denominator": 8370,
+              "fraction": 0.052568697729988054
+            },
+            {
+              "lower": 32,
+              "upper": 64,
+              "numerator": 926,
+              "denominator": 8370,
+              "fraction": 0.11063321385902031
+            },
+            {
+              "lower": 64,
+              "upper": 128,
+              "numerator": 1528,
+              "denominator": 8370,
+              "fraction": 0.1825567502986858
+            },
+            {
+              "lower": 128,
+              "upper": 256,
+              "numerator": 1854,
+              "denominator": 8370,
+              "fraction": 0.221505376344086
+            },
+            {
+              "lower": 256,
+              "upper": 512,
+              "numerator": 1837,
+              "denominator": 8370,
+              "fraction": 0.21947431302270012
+            },
+            {
+              "lower": 512,
+              "upper": 1024,
+              "numerator": 1135,
+              "denominator": 8370,
+              "fraction": 0.13560334528076465
+            },
+            {
+              "lower": 1024,
+              "upper": 2048,
+              "numerator": 372,
+              "denominator": 8370,
+              "fraction": 0.044444444444444446
+            },
+            {
+              "lower": 2048,
+              "upper": 4096,
+              "numerator": 43,
+              "denominator": 8370,
+              "fraction": 0.005137395459976105
+            },
+            {
+              "lower": 4096,
+              "upper": 8192,
+              "numerator": 1,
+              "denominator": 8370,
+              "fraction": 0.00011947431302270011
+            }
+          ],
+          "bin_rule": "log2",
+          "zero": {
+            "numerator": 0,
+            "denominator": 8370,
+            "fraction": 0.0
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              64,
+              128
+            ],
+            "p50": [
+              128,
+              256
+            ],
+            "p75": [
+              256,
+              512
+            ],
+            "p95": [
+              512,
+              1024
+            ]
+          },
+          "iqr_bounds": [
+            128,
+            448
+          ],
+          "minimum": 1.0258449074074074,
+          "maximum": 4230.056018518519,
+          "mean": 314.42411291926834,
+          "population_sd": 359.02390668762126,
+          "moment_status": "ok",
+          "skewness_population": 2.6818591264703637,
+          "excess_kurtosis_population": 11.107462163190863,
+          "modal_bin_count": 1854,
+          "above_p95_count_bounds": [
+            416,
+            1551
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "limitation": "Selection sensitivity, not a causal effect of category overlap"
+      },
+      "first15_candidate_conflict_sensitivity": {
+        "status": "computed",
+        "candidate_conflicts_in_first15": 1,
+        "candidate_groups_not_repeated_in_first15": 0,
+        "eligible_products_if_only_first15_conflicts_excluded": 8370,
+        "newly_included_vs_global_exclude": 0,
+        "future_low_share": {
+          "total": 8370,
+          "valid": 8370,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.0,
+              "upper": 0.0,
+              "numerator": 2347,
+              "denominator": 8370,
+              "fraction": 0.2804062126642772
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.1,
+              "numerator": 2128,
+              "denominator": 8370,
+              "fraction": 0.25424133811230587
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.2,
+              "numerator": 1483,
+              "denominator": 8370,
+              "fraction": 0.1771804062126643
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.3,
+              "numerator": 954,
+              "denominator": 8370,
+              "fraction": 0.11397849462365592
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.4,
+              "numerator": 578,
+              "denominator": 8370,
+              "fraction": 0.06905615292712067
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.5,
+              "numerator": 345,
+              "denominator": 8370,
+              "fraction": 0.04121863799283154
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.6,
+              "numerator": 236,
+              "denominator": 8370,
+              "fraction": 0.028195937873357228
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.7,
+              "numerator": 138,
+              "denominator": 8370,
+              "fraction": 0.016487455197132617
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.8,
+              "numerator": 103,
+              "denominator": 8370,
+              "fraction": 0.012305854241338112
+            },
+            {
+              "lower": 0.9,
+              "upper": 0.9,
+              "numerator": 38,
+              "denominator": 8370,
+              "fraction": 0.004540023894862605
+            },
+            {
+              "lower": 1.0,
+              "upper": 1.0,
+              "numerator": 20,
+              "denominator": 8370,
+              "fraction": 0.0023894862604540022
+            }
+          ],
+          "bin_rule": "discrete",
+          "zero": {
+            "numerator": 2347,
+            "denominator": 8370,
+            "fraction": 0.2804062126642772
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.1,
+              0.1
+            ],
+            "p75": [
+              0.3,
+              0.3
+            ],
+            "p95": [
+              0.6,
+              0.6
+            ]
+          },
+          "iqr_bounds": [
+            0.3,
+            0.3
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "mean": 0.18806451612903136,
+          "population_sd": 0.19505158009155302,
+          "moment_status": "ok",
+          "skewness_population": 1.3408305548283124,
+          "excess_kurtosis_population": 1.6898532812637184,
+          "modal_bin_count": 2347,
+          "above_p95_count_bounds": [
+            299,
+            299
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "note": "EXPLORATORY selection sensitivity only. Main exclude still excludes all candidate conflicts in observed sequence; boundary ties remain excluded. A matching user and timestamp is not a verified event identity."
+      },
+      "t5_year_strata": {
+        "2002": {
+          "mature_eligible_products": 3,
+          "observed_future_low_share": 0.16666666666666669,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2004": {
+          "mature_eligible_products": 6,
+          "observed_future_low_share": 0.2833333333333333,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2005": {
+          "mature_eligible_products": 12,
+          "observed_future_low_share": 0.16666666666666663,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2006": {
+          "mature_eligible_products": 5,
+          "observed_future_low_share": 0.1,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2007": {
+          "mature_eligible_products": 19,
+          "observed_future_low_share": 0.14210526315789473,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2008": {
+          "mature_eligible_products": 7,
+          "observed_future_low_share": 0.0857142857142857,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2009": {
+          "mature_eligible_products": 13,
+          "observed_future_low_share": 0.19230769230769232,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2010": {
+          "mature_eligible_products": 22,
+          "observed_future_low_share": 0.25,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2011": {
+          "mature_eligible_products": 48,
+          "observed_future_low_share": 0.17291666666666672,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2012": {
+          "mature_eligible_products": 85,
+          "observed_future_low_share": 0.1529411764705882,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2013": {
+          "mature_eligible_products": 221,
+          "observed_future_low_share": 0.12941176470588225,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2014": {
+          "mature_eligible_products": 342,
+          "observed_future_low_share": 0.13596491228070187,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2015": {
+          "mature_eligible_products": 663,
+          "observed_future_low_share": 0.15218702865761685,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2016": {
+          "mature_eligible_products": 999,
+          "observed_future_low_share": 0.16406406406406393,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2017": {
+          "mature_eligible_products": 916,
+          "observed_future_low_share": 0.1780567685589518,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2018": {
+          "mature_eligible_products": 1017,
+          "observed_future_low_share": 0.1889872173058012,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2019": {
+          "mature_eligible_products": 1330,
+          "observed_future_low_share": 0.20406015037593994,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2020": {
+          "mature_eligible_products": 1487,
+          "observed_future_low_share": 0.20948217888365853,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2021": {
+          "mature_eligible_products": 814,
+          "observed_future_low_share": 0.24213759213759195,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2022": {
+          "mature_eligible_products": 323,
+          "observed_future_low_share": 0.17523219814241486,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2023": {
+          "mature_eligible_products": 38,
+          "observed_future_low_share": 0.13157894736842107,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        }
+      },
+      "interpretation": "Unpaired cohort selection and calendar-stratum descriptions; not paired prediction improvement, causal impact, or a justified main-policy replacement"
+    },
+    "Appliances": {
+      "primary_category": "Appliances",
+      "exclude_eligible_products": 17878,
+      "retain_eligible_products": 17879,
+      "newly_included_when_retaining": 1,
+      "candidate_event_groups": 1,
+      "ties_excluded_in_both": 1,
+      "exclude_mean_future_low_share": 0.14298579259425057,
+      "retain_mean_future_low_share": 0.14298338833268193,
+      "unpaired_population_mean_difference": -2.4042615686392654e-06,
+      "exclusive_category_sensitivity": {
+        "included_products": 17878,
+        "excluded_overlap_products": 0,
+        "future_low_share": {
+          "total": 17878,
+          "valid": 17878,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.0,
+              "upper": 0.0,
+              "numerator": 6676,
+              "denominator": 17878,
+              "fraction": 0.3734198456203155
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.1,
+              "numerator": 4851,
+              "denominator": 17878,
+              "fraction": 0.2713390759592796
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.2,
+              "numerator": 2789,
+              "denominator": 17878,
+              "fraction": 0.15600178990938585
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.3,
+              "numerator": 1579,
+              "denominator": 17878,
+              "fraction": 0.08832084125741134
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.4,
+              "numerator": 871,
+              "denominator": 17878,
+              "fraction": 0.04871909609576015
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.5,
+              "numerator": 472,
+              "denominator": 17878,
+              "fraction": 0.026401163441100793
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.6,
+              "numerator": 266,
+              "denominator": 17878,
+              "fraction": 0.014878621769772905
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.7,
+              "numerator": 158,
+              "denominator": 17878,
+              "fraction": 0.008837677592571876
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.8,
+              "numerator": 124,
+              "denominator": 17878,
+              "fraction": 0.0069358988701197005
+            },
+            {
+              "lower": 0.9,
+              "upper": 0.9,
+              "numerator": 61,
+              "denominator": 17878,
+              "fraction": 0.0034120147667524334
+            },
+            {
+              "lower": 1.0,
+              "upper": 1.0,
+              "numerator": 31,
+              "denominator": 17878,
+              "fraction": 0.0017339747175299251
+            }
+          ],
+          "bin_rule": "discrete",
+          "zero": {
+            "numerator": 6676,
+            "denominator": 17878,
+            "fraction": 0.3734198456203155
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.1,
+              0.1
+            ],
+            "p75": [
+              0.2,
+              0.2
+            ],
+            "p95": [
+              0.5,
+              0.5
+            ]
+          },
+          "iqr_bounds": [
+            0.2,
+            0.2
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "mean": 0.14298579259425057,
+          "population_sd": 0.17168632803423994,
+          "moment_status": "ok",
+          "skewness_population": 1.7334570330305357,
+          "excess_kurtosis_population": 3.5627165650467845,
+          "modal_bin_count": 6676,
+          "above_p95_count_bounds": [
+            640,
+            640
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "maturity_days": {
+          "total": 17878,
+          "valid": 17878,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 1,
+              "upper": 2,
+              "numerator": 2,
+              "denominator": 17878,
+              "fraction": 0.00011186933661483388
+            },
+            {
+              "lower": 2,
+              "upper": 4,
+              "numerator": 17,
+              "denominator": 17878,
+              "fraction": 0.0009508893612260879
+            },
+            {
+              "lower": 4,
+              "upper": 8,
+              "numerator": 75,
+              "denominator": 17878,
+              "fraction": 0.00419510012305627
+            },
+            {
+              "lower": 8,
+              "upper": 16,
+              "numerator": 217,
+              "denominator": 17878,
+              "fraction": 0.012137823022709476
+            },
+            {
+              "lower": 16,
+              "upper": 32,
+              "numerator": 566,
+              "denominator": 17878,
+              "fraction": 0.03165902226199799
+            },
+            {
+              "lower": 32,
+              "upper": 64,
+              "numerator": 1354,
+              "denominator": 17878,
+              "fraction": 0.07573554088824254
+            },
+            {
+              "lower": 64,
+              "upper": 128,
+              "numerator": 2604,
+              "denominator": 17878,
+              "fraction": 0.1456538762725137
+            },
+            {
+              "lower": 128,
+              "upper": 256,
+              "numerator": 3961,
+              "denominator": 17878,
+              "fraction": 0.2215572211656785
+            },
+            {
+              "lower": 256,
+              "upper": 512,
+              "numerator": 4541,
+              "denominator": 17878,
+              "fraction": 0.2539993287839803
+            },
+            {
+              "lower": 512,
+              "upper": 1024,
+              "numerator": 3243,
+              "denominator": 17878,
+              "fraction": 0.18139612932095311
+            },
+            {
+              "lower": 1024,
+              "upper": 2048,
+              "numerator": 1174,
+              "denominator": 17878,
+              "fraction": 0.06566730059290748
+            },
+            {
+              "lower": 2048,
+              "upper": 4096,
+              "numerator": 123,
+              "denominator": 17878,
+              "fraction": 0.006879964201812284
+            },
+            {
+              "lower": 4096,
+              "upper": 8192,
+              "numerator": 1,
+              "denominator": 17878,
+              "fraction": 5.593466830741694e-05
+            }
+          ],
+          "bin_rule": "log2",
+          "zero": {
+            "numerator": 0,
+            "denominator": 17878,
+            "fraction": 0.0
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              64,
+              128
+            ],
+            "p50": [
+              256,
+              512
+            ],
+            "p75": [
+              512,
+              1024
+            ],
+            "p95": [
+              1024,
+              2048
+            ]
+          },
+          "iqr_bounds": [
+            384,
+            960
+          ],
+          "minimum": 1.255830150462963,
+          "maximum": 4151.607744282407,
+          "mean": 388.46563613015144,
+          "population_sd": 395.7459323350124,
+          "moment_status": "ok",
+          "skewness_population": 2.2000956487749206,
+          "excess_kurtosis_population": 6.8536147890252614,
+          "modal_bin_count": 4541,
+          "above_p95_count_bounds": [
+            124,
+            1298
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "limitation": "Selection sensitivity, not a causal effect of category overlap"
+      },
+      "first15_candidate_conflict_sensitivity": {
+        "status": "computed",
+        "candidate_conflicts_in_first15": 1,
+        "candidate_groups_not_repeated_in_first15": 0,
+        "eligible_products_if_only_first15_conflicts_excluded": 17878,
+        "newly_included_vs_global_exclude": 0,
+        "future_low_share": {
+          "total": 17878,
+          "valid": 17878,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.0,
+              "upper": 0.0,
+              "numerator": 6676,
+              "denominator": 17878,
+              "fraction": 0.3734198456203155
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.1,
+              "numerator": 4851,
+              "denominator": 17878,
+              "fraction": 0.2713390759592796
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.2,
+              "numerator": 2789,
+              "denominator": 17878,
+              "fraction": 0.15600178990938585
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.3,
+              "numerator": 1579,
+              "denominator": 17878,
+              "fraction": 0.08832084125741134
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.4,
+              "numerator": 871,
+              "denominator": 17878,
+              "fraction": 0.04871909609576015
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.5,
+              "numerator": 472,
+              "denominator": 17878,
+              "fraction": 0.026401163441100793
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.6,
+              "numerator": 266,
+              "denominator": 17878,
+              "fraction": 0.014878621769772905
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.7,
+              "numerator": 158,
+              "denominator": 17878,
+              "fraction": 0.008837677592571876
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.8,
+              "numerator": 124,
+              "denominator": 17878,
+              "fraction": 0.0069358988701197005
+            },
+            {
+              "lower": 0.9,
+              "upper": 0.9,
+              "numerator": 61,
+              "denominator": 17878,
+              "fraction": 0.0034120147667524334
+            },
+            {
+              "lower": 1.0,
+              "upper": 1.0,
+              "numerator": 31,
+              "denominator": 17878,
+              "fraction": 0.0017339747175299251
+            }
+          ],
+          "bin_rule": "discrete",
+          "zero": {
+            "numerator": 6676,
+            "denominator": 17878,
+            "fraction": 0.3734198456203155
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.1,
+              0.1
+            ],
+            "p75": [
+              0.2,
+              0.2
+            ],
+            "p95": [
+              0.5,
+              0.5
+            ]
+          },
+          "iqr_bounds": [
+            0.2,
+            0.2
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "mean": 0.14298579259425057,
+          "population_sd": 0.17168632803423994,
+          "moment_status": "ok",
+          "skewness_population": 1.7334570330305357,
+          "excess_kurtosis_population": 3.5627165650467845,
+          "modal_bin_count": 6676,
+          "above_p95_count_bounds": [
+            640,
+            640
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "note": "EXPLORATORY selection sensitivity only. Main exclude still excludes all candidate conflicts in observed sequence; boundary ties remain excluded. A matching user and timestamp is not a verified event identity."
+      },
+      "t5_year_strata": {
+        "2005": {
+          "mature_eligible_products": 7,
+          "observed_future_low_share": 0.24285714285714285,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2006": {
+          "mature_eligible_products": 7,
+          "observed_future_low_share": 0.1285714285714286,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2007": {
+          "mature_eligible_products": 19,
+          "observed_future_low_share": 0.15789473684210528,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2008": {
+          "mature_eligible_products": 23,
+          "observed_future_low_share": 0.19999999999999998,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2009": {
+          "mature_eligible_products": 43,
+          "observed_future_low_share": 0.16279069767441864,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2010": {
+          "mature_eligible_products": 111,
+          "observed_future_low_share": 0.24954954954954936,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2011": {
+          "mature_eligible_products": 230,
+          "observed_future_low_share": 0.23173913043478256,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2012": {
+          "mature_eligible_products": 358,
+          "observed_future_low_share": 0.14972067039106152,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2013": {
+          "mature_eligible_products": 797,
+          "observed_future_low_share": 0.1274780426599748,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2014": {
+          "mature_eligible_products": 1138,
+          "observed_future_low_share": 0.09165202108963101,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2015": {
+          "mature_eligible_products": 1391,
+          "observed_future_low_share": 0.11445003594536314,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2016": {
+          "mature_eligible_products": 1617,
+          "observed_future_low_share": 0.11706864564007423,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2017": {
+          "mature_eligible_products": 1317,
+          "observed_future_low_share": 0.13196659073652245,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2018": {
+          "mature_eligible_products": 1853,
+          "observed_future_low_share": 0.13405288720992958,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2019": {
+          "mature_eligible_products": 2694,
+          "observed_future_low_share": 0.14261321455085343,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2020": {
+          "mature_eligible_products": 2617,
+          "observed_future_low_share": 0.16094764998089395,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2021": {
+          "mature_eligible_products": 2066,
+          "observed_future_low_share": 0.17352371732817012,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2022": {
+          "mature_eligible_products": 1392,
+          "observed_future_low_share": 0.17406609195402303,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2023": {
+          "mature_eligible_products": 198,
+          "observed_future_low_share": 0.10959595959595964,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        }
+      },
+      "interpretation": "Unpaired cohort selection and calendar-stratum descriptions; not paired prediction improvement, causal impact, or a justified main-policy replacement"
+    },
+    "Beauty_and_Personal_Care": {
+      "primary_category": "Beauty_and_Personal_Care",
+      "exclude_eligible_products": 189217,
+      "retain_eligible_products": 189261,
+      "newly_included_when_retaining": 44,
+      "candidate_event_groups": 62,
+      "ties_excluded_in_both": 104,
+      "exclude_mean_future_low_share": 0.1514483370944432,
+      "retain_mean_future_low_share": 0.1514458868969299,
+      "unpaired_population_mean_difference": -2.4501975132984466e-06,
+      "exclusive_category_sensitivity": {
+        "included_products": 189217,
+        "excluded_overlap_products": 0,
+        "future_low_share": {
+          "total": 189217,
+          "valid": 189217,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.0,
+              "upper": 0.0,
+              "numerator": 62912,
+              "denominator": 189217,
+              "fraction": 0.3324859817035467
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.1,
+              "numerator": 52072,
+              "denominator": 189217,
+              "fraction": 0.2751972602884519
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.2,
+              "numerator": 33145,
+              "denominator": 189217,
+              "fraction": 0.17516925012023232
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.3,
+              "numerator": 18950,
+              "denominator": 189217,
+              "fraction": 0.10014956372841764
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.4,
+              "numerator": 10399,
+              "denominator": 189217,
+              "fraction": 0.054958064021731666
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.5,
+              "numerator": 5752,
+              "denominator": 189217,
+              "fraction": 0.030398959924319697
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.6,
+              "numerator": 2993,
+              "denominator": 189217,
+              "fraction": 0.01581781763795008
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.7,
+              "numerator": 1616,
+              "denominator": 189217,
+              "fraction": 0.00854045883826506
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.8,
+              "numerator": 827,
+              "denominator": 189217,
+              "fraction": 0.004370643229730944
+            },
+            {
+              "lower": 0.9,
+              "upper": 0.9,
+              "numerator": 398,
+              "denominator": 189217,
+              "fraction": 0.002103405085166766
+            },
+            {
+              "lower": 1.0,
+              "upper": 1.0,
+              "numerator": 153,
+              "denominator": 189217,
+              "fraction": 0.0008085954221872242
+            }
+          ],
+          "bin_rule": "discrete",
+          "zero": {
+            "numerator": 62912,
+            "denominator": 189217,
+            "fraction": 0.3324859817035467
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.1,
+              0.1
+            ],
+            "p75": [
+              0.2,
+              0.2
+            ],
+            "p95": [
+              0.5,
+              0.5
+            ]
+          },
+          "iqr_bounds": [
+            0.2,
+            0.2
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "mean": 0.1514483370944432,
+          "population_sd": 0.16558212206559883,
+          "moment_status": "ok",
+          "skewness_population": 1.474251402169839,
+          "excess_kurtosis_population": 2.522718856678104,
+          "modal_bin_count": 62912,
+          "above_p95_count_bounds": [
+            5987,
+            5987
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "maturity_days": {
+          "total": 189217,
+          "valid": 189217,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.015625,
+              "upper": 0.03125,
+              "numerator": 2,
+              "denominator": 189217,
+              "fraction": 1.0569874799832996e-05
+            },
+            {
+              "lower": 0.03125,
+              "upper": 0.0625,
+              "numerator": 3,
+              "denominator": 189217,
+              "fraction": 1.5854812199749494e-05
+            },
+            {
+              "lower": 0.0625,
+              "upper": 0.125,
+              "numerator": 6,
+              "denominator": 189217,
+              "fraction": 3.170962439949899e-05
+            },
+            {
+              "lower": 0.125,
+              "upper": 0.25,
+              "numerator": 10,
+              "denominator": 189217,
+              "fraction": 5.284937399916498e-05
+            },
+            {
+              "lower": 0.25,
+              "upper": 0.5,
+              "numerator": 4,
+              "denominator": 189217,
+              "fraction": 2.1139749599665992e-05
+            },
+            {
+              "lower": 0.5,
+              "upper": 1,
+              "numerator": 26,
+              "denominator": 189217,
+              "fraction": 0.00013740837239782896
+            },
+            {
+              "lower": 1,
+              "upper": 2,
+              "numerator": 142,
+              "denominator": 189217,
+              "fraction": 0.0007504611107881427
+            },
+            {
+              "lower": 2,
+              "upper": 4,
+              "numerator": 627,
+              "denominator": 189217,
+              "fraction": 0.003313655749747644
+            },
+            {
+              "lower": 4,
+              "upper": 8,
+              "numerator": 2196,
+              "denominator": 189217,
+              "fraction": 0.01160572253021663
+            },
+            {
+              "lower": 8,
+              "upper": 16,
+              "numerator": 5272,
+              "denominator": 189217,
+              "fraction": 0.02786218997235978
+            },
+            {
+              "lower": 16,
+              "upper": 32,
+              "numerator": 10525,
+              "denominator": 189217,
+              "fraction": 0.05562396613412114
+            },
+            {
+              "lower": 32,
+              "upper": 64,
+              "numerator": 18260,
+              "denominator": 189217,
+              "fraction": 0.09650295692247525
+            },
+            {
+              "lower": 64,
+              "upper": 128,
+              "numerator": 27011,
+              "denominator": 189217,
+              "fraction": 0.14275144410914453
+            },
+            {
+              "lower": 128,
+              "upper": 256,
+              "numerator": 36474,
+              "denominator": 189217,
+              "fraction": 0.19276280672455434
+            },
+            {
+              "lower": 256,
+              "upper": 512,
+              "numerator": 41909,
+              "denominator": 189217,
+              "fraction": 0.2214864414931005
+            },
+            {
+              "lower": 512,
+              "upper": 1024,
+              "numerator": 31775,
+              "denominator": 189217,
+              "fraction": 0.16792888588234672
+            },
+            {
+              "lower": 1024,
+              "upper": 2048,
+              "numerator": 12872,
+              "denominator": 189217,
+              "fraction": 0.06802771421172517
+            },
+            {
+              "lower": 2048,
+              "upper": 4096,
+              "numerator": 2094,
+              "denominator": 189217,
+              "fraction": 0.011066658915425147
+            },
+            {
+              "lower": 4096,
+              "upper": 8192,
+              "numerator": 9,
+              "denominator": 189217,
+              "fraction": 4.756443659924848e-05
+            }
+          ],
+          "bin_rule": "log2",
+          "zero": {
+            "numerator": 0,
+            "denominator": 189217,
+            "fraction": 0.0
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              64,
+              128
+            ],
+            "p50": [
+              128,
+              256
+            ],
+            "p75": [
+              256,
+              512
+            ],
+            "p95": [
+              1024,
+              2048
+            ]
+          },
+          "iqr_bounds": [
+            128,
+            448
+          ],
+          "minimum": 0.01920138888888889,
+          "maximum": 5722.051082337963,
+          "mean": 378.18484001482074,
+          "population_sd": 434.6252127265946,
+          "moment_status": "ok",
+          "skewness_population": 2.3753317802213902,
+          "excess_kurtosis_population": 7.78076194236867,
+          "modal_bin_count": 41909,
+          "above_p95_count_bounds": [
+            2103,
+            14975
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "limitation": "Selection sensitivity, not a causal effect of category overlap"
+      },
+      "first15_candidate_conflict_sensitivity": {
+        "status": "computed",
+        "candidate_conflicts_in_first15": 29,
+        "candidate_groups_not_repeated_in_first15": 33,
+        "eligible_products_if_only_first15_conflicts_excluded": 189248,
+        "newly_included_vs_global_exclude": 31,
+        "future_low_share": {
+          "total": 189248,
+          "valid": 189248,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.0,
+              "upper": 0.0,
+              "numerator": 62925,
+              "denominator": 189248,
+              "fraction": 0.3325002113628678
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.1,
+              "numerator": 52078,
+              "denominator": 189248,
+              "fraction": 0.2751838856949611
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.2,
+              "numerator": 33152,
+              "denominator": 189248,
+              "fraction": 0.17517754480892797
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.3,
+              "numerator": 18951,
+              "denominator": 189248,
+              "fraction": 0.10013844267839025
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.4,
+              "numerator": 10401,
+              "denominator": 189248,
+              "fraction": 0.054959629692255665
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.5,
+              "numerator": 5753,
+              "denominator": 189248,
+              "fraction": 0.030399264457220156
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.6,
+              "numerator": 2993,
+              "denominator": 189248,
+              "fraction": 0.01581522658099425
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.7,
+              "numerator": 1616,
+              "denominator": 189248,
+              "fraction": 0.008539059857964153
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.8,
+              "numerator": 828,
+              "denominator": 189248,
+              "fraction": 0.004375211362867772
+            },
+            {
+              "lower": 0.9,
+              "upper": 0.9,
+              "numerator": 398,
+              "denominator": 189248,
+              "fraction": 0.0021030605343253296
+            },
+            {
+              "lower": 1.0,
+              "upper": 1.0,
+              "numerator": 153,
+              "denominator": 189248,
+              "fraction": 0.0008084629692255665
+            }
+          ],
+          "bin_rule": "discrete",
+          "zero": {
+            "numerator": 62925,
+            "denominator": 189248,
+            "fraction": 0.3325002113628678
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.1,
+              0.1
+            ],
+            "p75": [
+              0.2,
+              0.2
+            ],
+            "p95": [
+              0.5,
+              0.5
+            ]
+          },
+          "iqr_bounds": [
+            0.2,
+            0.2
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "mean": 0.1514467788298937,
+          "population_sd": 0.16558480821410265,
+          "moment_status": "ok",
+          "skewness_population": 1.4743201719784211,
+          "excess_kurtosis_population": 2.5229644152016277,
+          "modal_bin_count": 62925,
+          "above_p95_count_bounds": [
+            5988,
+            5988
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "note": "EXPLORATORY selection sensitivity only. Main exclude still excludes all candidate conflicts in observed sequence; boundary ties remain excluded. A matching user and timestamp is not a verified event identity."
+      },
+      "t5_year_strata": {
+        "2002": {
+          "mature_eligible_products": 3,
+          "observed_future_low_share": 0.2,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2003": {
+          "mature_eligible_products": 15,
+          "observed_future_low_share": 0.19999999999999996,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2004": {
+          "mature_eligible_products": 20,
+          "observed_future_low_share": 0.08000000000000002,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2005": {
+          "mature_eligible_products": 64,
+          "observed_future_low_share": 0.18125000000000005,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2006": {
+          "mature_eligible_products": 89,
+          "observed_future_low_share": 0.18202247191011242,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2007": {
+          "mature_eligible_products": 227,
+          "observed_future_low_share": 0.14405286343612336,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2008": {
+          "mature_eligible_products": 356,
+          "observed_future_low_share": 0.14185393258426965,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2009": {
+          "mature_eligible_products": 681,
+          "observed_future_low_share": 0.15859030837004418,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2010": {
+          "mature_eligible_products": 1512,
+          "observed_future_low_share": 0.16216931216931244,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2011": {
+          "mature_eligible_products": 3235,
+          "observed_future_low_share": 0.14976816074188595,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2012": {
+          "mature_eligible_products": 6158,
+          "observed_future_low_share": 0.13428061058785243,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2013": {
+          "mature_eligible_products": 11708,
+          "observed_future_low_share": 0.13347283908438654,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2014": {
+          "mature_eligible_products": 13280,
+          "observed_future_low_share": 0.1280496987951802,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2015": {
+          "mature_eligible_products": 15188,
+          "observed_future_low_share": 0.12833157756123284,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2016": {
+          "mature_eligible_products": 15505,
+          "observed_future_low_share": 0.13366010964205108,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2017": {
+          "mature_eligible_products": 14092,
+          "observed_future_low_share": 0.1559608288390583,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2018": {
+          "mature_eligible_products": 15916,
+          "observed_future_low_share": 0.1564023624026135,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2019": {
+          "mature_eligible_products": 21810,
+          "observed_future_low_share": 0.16002751031636925,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2020": {
+          "mature_eligible_products": 23037,
+          "observed_future_low_share": 0.17753179667491528,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2021": {
+          "mature_eligible_products": 20171,
+          "observed_future_low_share": 0.20185910465519913,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2022": {
+          "mature_eligible_products": 21295,
+          "observed_future_low_share": 0.13620098614698387,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2023": {
+          "mature_eligible_products": 4855,
+          "observed_future_low_share": 0.07248197734294555,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        }
+      },
+      "interpretation": "Unpaired cohort selection and calendar-stratum descriptions; not paired prediction improvement, causal impact, or a justified main-policy replacement"
+    },
+    "Electronics": {
+      "primary_category": "Electronics",
+      "exclude_eligible_products": 302141,
+      "retain_eligible_products": 302197,
+      "newly_included_when_retaining": 56,
+      "candidate_event_groups": 67,
+      "ties_excluded_in_both": 83,
+      "exclude_mean_future_low_share": 0.16478266769488395,
+      "retain_mean_future_low_share": 0.1647719864856312,
+      "unpaired_population_mean_difference": -1.0681209252738633e-05,
+      "exclusive_category_sensitivity": {
+        "included_products": 302141,
+        "excluded_overlap_products": 0,
+        "future_low_share": {
+          "total": 302141,
+          "valid": 302141,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.0,
+              "upper": 0.0,
+              "numerator": 94077,
+              "denominator": 302141,
+              "fraction": 0.31136787129188026
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.1,
+              "numerator": 79508,
+              "denominator": 302141,
+              "fraction": 0.2631486623794851
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.2,
+              "numerator": 53741,
+              "denominator": 302141,
+              "fraction": 0.17786728712753316
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.3,
+              "numerator": 32940,
+              "denominator": 302141,
+              "fraction": 0.10902194670700104
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.4,
+              "numerator": 19205,
+              "denominator": 302141,
+              "fraction": 0.0635630384489361
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.5,
+              "numerator": 10738,
+              "denominator": 302141,
+              "fraction": 0.03553969835275583
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.6,
+              "numerator": 6095,
+              "denominator": 302141,
+              "fraction": 0.020172700825111453
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.7,
+              "numerator": 3089,
+              "denominator": 302141,
+              "fraction": 0.010223703502669284
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.8,
+              "numerator": 1654,
+              "denominator": 302141,
+              "fraction": 0.005474265326453543
+            },
+            {
+              "lower": 0.9,
+              "upper": 0.9,
+              "numerator": 809,
+              "denominator": 302141,
+              "fraction": 0.0026775578289606507
+            },
+            {
+              "lower": 1.0,
+              "upper": 1.0,
+              "numerator": 285,
+              "denominator": 302141,
+              "fraction": 0.0009432682092135791
+            }
+          ],
+          "bin_rule": "discrete",
+          "zero": {
+            "numerator": 94077,
+            "denominator": 302141,
+            "fraction": 0.31136787129188026
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.1,
+              0.1
+            ],
+            "p75": [
+              0.2,
+              0.2
+            ],
+            "p95": [
+              0.5,
+              0.5
+            ]
+          },
+          "iqr_bounds": [
+            0.2,
+            0.2
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "mean": 0.16478266769488395,
+          "population_sd": 0.17420460198528548,
+          "moment_status": "ok",
+          "skewness_population": 1.3667961472702002,
+          "excess_kurtosis_population": 2.005245115974783,
+          "modal_bin_count": 94077,
+          "above_p95_count_bounds": [
+            11932,
+            11932
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "maturity_days": {
+          "total": 302141,
+          "valid": 302141,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.00390625,
+              "upper": 0.0078125,
+              "numerator": 1,
+              "denominator": 302141,
+              "fraction": 3.309713014784488e-06
+            },
+            {
+              "lower": 0.0078125,
+              "upper": 0.015625,
+              "numerator": 3,
+              "denominator": 302141,
+              "fraction": 9.929139044353464e-06
+            },
+            {
+              "lower": 0.015625,
+              "upper": 0.03125,
+              "numerator": 4,
+              "denominator": 302141,
+              "fraction": 1.3238852059137951e-05
+            },
+            {
+              "lower": 0.03125,
+              "upper": 0.0625,
+              "numerator": 14,
+              "denominator": 302141,
+              "fraction": 4.633598220698283e-05
+            },
+            {
+              "lower": 0.0625,
+              "upper": 0.125,
+              "numerator": 11,
+              "denominator": 302141,
+              "fraction": 3.6406843162629366e-05
+            },
+            {
+              "lower": 0.125,
+              "upper": 0.25,
+              "numerator": 36,
+              "denominator": 302141,
+              "fraction": 0.00011914966853224156
+            },
+            {
+              "lower": 0.25,
+              "upper": 0.5,
+              "numerator": 33,
+              "denominator": 302141,
+              "fraction": 0.0001092205294878881
+            },
+            {
+              "lower": 0.5,
+              "upper": 1,
+              "numerator": 86,
+              "denominator": 302141,
+              "fraction": 0.00028463531927146597
+            },
+            {
+              "lower": 1,
+              "upper": 2,
+              "numerator": 201,
+              "denominator": 302141,
+              "fraction": 0.000665252315971682
+            },
+            {
+              "lower": 2,
+              "upper": 4,
+              "numerator": 873,
+              "denominator": 302141,
+              "fraction": 0.002889379461906858
+            },
+            {
+              "lower": 4,
+              "upper": 8,
+              "numerator": 2837,
+              "denominator": 302141,
+              "fraction": 0.009389655822943592
+            },
+            {
+              "lower": 8,
+              "upper": 16,
+              "numerator": 7860,
+              "denominator": 302141,
+              "fraction": 0.026014344296206075
+            },
+            {
+              "lower": 16,
+              "upper": 32,
+              "numerator": 19267,
+              "denominator": 302141,
+              "fraction": 0.06376824065585274
+            },
+            {
+              "lower": 32,
+              "upper": 64,
+              "numerator": 37101,
+              "denominator": 302141,
+              "fraction": 0.12279366256151929
+            },
+            {
+              "lower": 64,
+              "upper": 128,
+              "numerator": 54036,
+              "denominator": 302141,
+              "fraction": 0.1788436524668946
+            },
+            {
+              "lower": 128,
+              "upper": 256,
+              "numerator": 64689,
+              "denominator": 302141,
+              "fraction": 0.21410202521339375
+            },
+            {
+              "lower": 256,
+              "upper": 512,
+              "numerator": 59972,
+              "denominator": 302141,
+              "fraction": 0.1984901089226553
+            },
+            {
+              "lower": 512,
+              "upper": 1024,
+              "numerator": 38393,
+              "denominator": 302141,
+              "fraction": 0.12706981177662086
+            },
+            {
+              "lower": 1024,
+              "upper": 2048,
+              "numerator": 13893,
+              "denominator": 302141,
+              "fraction": 0.04598184291440089
+            },
+            {
+              "lower": 2048,
+              "upper": 4096,
+              "numerator": 2583,
+              "denominator": 302141,
+              "fraction": 0.008548988717188333
+            },
+            {
+              "lower": 4096,
+              "upper": 8192,
+              "numerator": 248,
+              "denominator": 302141,
+              "fraction": 0.000820808827666553
+            }
+          ],
+          "bin_rule": "log2",
+          "zero": {
+            "numerator": 0,
+            "denominator": 302141,
+            "fraction": 0.0
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              64,
+              128
+            ],
+            "p50": [
+              128,
+              256
+            ],
+            "p75": [
+              256,
+              512
+            ],
+            "p95": [
+              1024,
+              2048
+            ]
+          },
+          "iqr_bounds": [
+            128,
+            448
+          ],
+          "minimum": 0.005138888888888889,
+          "maximum": 7946.968173854167,
+          "mean": 315.57944356357433,
+          "population_sd": 416.60325010199443,
+          "moment_status": "ok",
+          "skewness_population": 3.8282099283032407,
+          "excess_kurtosis_population": 25.88203436818861,
+          "modal_bin_count": 64689,
+          "above_p95_count_bounds": [
+            2831,
+            16724
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "limitation": "Selection sensitivity, not a causal effect of category overlap"
+      },
+      "first15_candidate_conflict_sensitivity": {
+        "status": "computed",
+        "candidate_conflicts_in_first15": 21,
+        "candidate_groups_not_repeated_in_first15": 46,
+        "eligible_products_if_only_first15_conflicts_excluded": 302183,
+        "newly_included_vs_global_exclude": 42,
+        "future_low_share": {
+          "total": 302183,
+          "valid": 302183,
+          "excluded": 0,
+          "bins": [
+            {
+              "lower": 0.0,
+              "upper": 0.0,
+              "numerator": 94093,
+              "denominator": 302183,
+              "fraction": 0.31137754274727564
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.1,
+              "numerator": 79525,
+              "denominator": 302183,
+              "fraction": 0.263168345009481
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.2,
+              "numerator": 53746,
+              "denominator": 302183,
+              "fraction": 0.17785911186267925
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.3,
+              "numerator": 32943,
+              "denominator": 302183,
+              "fraction": 0.10901672165542073
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.4,
+              "numerator": 19206,
+              "denominator": 302183,
+              "fraction": 0.06355751316255381
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.5,
+              "numerator": 10738,
+              "denominator": 302183,
+              "fraction": 0.035534758738909863
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.6,
+              "numerator": 6095,
+              "denominator": 302183,
+              "fraction": 0.020169897049139098
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.7,
+              "numerator": 3089,
+              "denominator": 302183,
+              "fraction": 0.01022228252416582
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.8,
+              "numerator": 1654,
+              "denominator": 302183,
+              "fraction": 0.005473504465836927
+            },
+            {
+              "lower": 0.9,
+              "upper": 0.9,
+              "numerator": 809,
+              "denominator": 302183,
+              "fraction": 0.0026771856788767073
+            },
+            {
+              "lower": 1.0,
+              "upper": 1.0,
+              "numerator": 285,
+              "denominator": 302183,
+              "fraction": 0.0009431371056611392
+            }
+          ],
+          "bin_rule": "discrete",
+          "zero": {
+            "numerator": 94093,
+            "denominator": 302183,
+            "fraction": 0.31137754274727564
+          },
+          "quantile_method": "inverse empirical CDF (nearest rank); brackets are bin bounds",
+          "quantile_bounds": {
+            "p25": [
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.1,
+              0.1
+            ],
+            "p75": [
+              0.2,
+              0.2
+            ],
+            "p95": [
+              0.5,
+              0.5
+            ]
+          },
+          "iqr_bounds": [
+            0.2,
+            0.2
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "mean": 0.16477300179030638,
+          "population_sd": 0.17419840493975827,
+          "moment_status": "ok",
+          "skewness_population": 1.3668837122235407,
+          "excess_kurtosis_population": 2.0056230898780454,
+          "modal_bin_count": 94093,
+          "above_p95_count_bounds": [
+            11932,
+            11932
+          ],
+          "above_p95_bounds_definition": "lower=definitely beyond P95 bin; upper=possibly beyond P95 bin; no clipping",
+          "shape_status": "computed_from_streaming_full_values"
+        },
+        "note": "EXPLORATORY selection sensitivity only. Main exclude still excludes all candidate conflicts in observed sequence; boundary ties remain excluded. A matching user and timestamp is not a verified event identity."
+      },
+      "t5_year_strata": {
+        "1999": {
+          "mature_eligible_products": 16,
+          "observed_future_low_share": 0.11250000000000002,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2000": {
+          "mature_eligible_products": 83,
+          "observed_future_low_share": 0.13493975903614458,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2001": {
+          "mature_eligible_products": 195,
+          "observed_future_low_share": 0.19333333333333322,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2002": {
+          "mature_eligible_products": 210,
+          "observed_future_low_share": 0.2090476190476191,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2003": {
+          "mature_eligible_products": 349,
+          "observed_future_low_share": 0.23266475644699133,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2004": {
+          "mature_eligible_products": 512,
+          "observed_future_low_share": 0.27089843750000014,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2005": {
+          "mature_eligible_products": 880,
+          "observed_future_low_share": 0.2302272727272728,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2006": {
+          "mature_eligible_products": 1335,
+          "observed_future_low_share": 0.1951310861423225,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2007": {
+          "mature_eligible_products": 2404,
+          "observed_future_low_share": 0.17545757071547413,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2008": {
+          "mature_eligible_products": 2859,
+          "observed_future_low_share": 0.16544246239944074,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2009": {
+          "mature_eligible_products": 3912,
+          "observed_future_low_share": 0.17476993865030685,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2010": {
+          "mature_eligible_products": 6409,
+          "observed_future_low_share": 0.17672023716648438,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2011": {
+          "mature_eligible_products": 8933,
+          "observed_future_low_share": 0.1733124370312316,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2012": {
+          "mature_eligible_products": 13299,
+          "observed_future_low_share": 0.15251522670877418,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2013": {
+          "mature_eligible_products": 18784,
+          "observed_future_low_share": 0.14681643952299847,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2014": {
+          "mature_eligible_products": 21487,
+          "observed_future_low_share": 0.1426350816772932,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2015": {
+          "mature_eligible_products": 23259,
+          "observed_future_low_share": 0.14777935422847044,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2016": {
+          "mature_eligible_products": 26220,
+          "observed_future_low_share": 0.15232646834477656,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2017": {
+          "mature_eligible_products": 25401,
+          "observed_future_low_share": 0.16976103303019574,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2018": {
+          "mature_eligible_products": 27090,
+          "observed_future_low_share": 0.1651273532668884,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2019": {
+          "mature_eligible_products": 35984,
+          "observed_future_low_share": 0.16622665629168548,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2020": {
+          "mature_eligible_products": 31905,
+          "observed_future_low_share": 0.18116282714308052,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2021": {
+          "mature_eligible_products": 24996,
+          "observed_future_low_share": 0.20065210433669373,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2022": {
+          "mature_eligible_products": 21181,
+          "observed_future_low_share": 0.16498276757471253,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        },
+        "2023": {
+          "mature_eligible_products": 4438,
+          "observed_future_low_share": 0.09276701216764305,
+          "nonmature_or_excluded_products_not_assigned_zero": true
+        }
+      },
+      "interpretation": "Unpaired cohort selection and calendar-stratum descriptions; not paired prediction improvement, causal impact, or a justified main-policy replacement"
+    }
+  },
+  "earliest_event": "t5 fifth valid observed review",
+  "notes": [
+    "Different policy populations mean their overall target averages are NOT a paired effect.",
+    "Exact-copy sensitivity is separate and recorded under global_products.json.",
+    "Boundary ties are excluded in BOTH policies; no arbitrary chronology is assumed.",
+    "Excluding multi-category products changes the population, not the outcomes of retained products.",
+    "Observed t5-year strata are descriptive, CONDITIONAL ON 15 reviews and other eligibility; not a time-cutoff or held-out performance sensitivity.",
+    "Time-block sensitivity with calendar cutoffs still awaits predeclared dates and real follow-up coverage."
+  ]
+}

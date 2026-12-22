@@ -1,0 +1,39 @@
+{
+  "mode": "rescoring archived predictions; no checkpoint replay in this environment",
+  "exact_input_hashes": true,
+  "tables": {
+    "benchmark": {
+      "rows": 156,
+      "max_abs_numeric_difference": 0.0
+    },
+    "mae_intervals": {
+      "rows": 78,
+      "max_abs_numeric_difference": 0.0
+    },
+    "paired_gains": {
+      "rows": 24,
+      "max_abs_numeric_difference": 0.0
+    },
+    "category_contrasts": {
+      "rows": 24,
+      "max_abs_numeric_difference": 0.0
+    },
+    "error_groups": {
+      "rows": 428,
+      "max_abs_numeric_difference": 0.0
+    },
+    "error_examples": {
+      "rows": 320,
+      "max_abs_numeric_difference": 3.552713678800501e-15
+    },
+    "sensitivity_excluding_exposed": {
+      "rows": 24,
+      "max_abs_numeric_difference": 0.0
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

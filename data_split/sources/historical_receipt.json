@@ -1,0 +1,22 @@
+{
+  "version": "phase3/1",
+  "source": "real_inputs/representation_audit/samples/balanced/",
+  "scope": "historical_train_sample",
+  "archive_name": "PHASE1_PHASE2_FULL_HISTORICAL_PRIVATE.zip",
+  "population_document_sha256": "583adc4a8dcc2cc0d1c37767a50a36a7e9ce664ddd69d9b28d43af5692f31eb3",
+  "members_sha256": {
+    "reviews_cohort.jsonl": "b022d1d3e82e9376d1bc21484fc284e9483ef51cecad90f139248250267c64e4",
+    "features_scaled.csv.gz": "107f139021c3d5d3c71108591e66eb03ed4b2bf4d331b6305c3c67e13dce3a8d"
+  },
+  "sampling_manifest_sha256": "bc445bfd36550e587a7b47937fab92ea1add4ef04b3c9cd15e69f640b55e85d1",
+  "rows": 512,
+  "categories": {
+    "All_Beauty": 128,
+    "Appliances": 128,
+    "Beauty_and_Personal_Care": 128,
+    "Electronics": 128
+  },
+  "unique_parents": 512,
+  "keys_sha256": "9fdfebf2544eb1ba3558ce8ff774cc376c306bc57e693a2093a7c48818efdf18",
+  "test_overlap": "UNKNOWN_UNTIL_NEW_SPLIT"
+}

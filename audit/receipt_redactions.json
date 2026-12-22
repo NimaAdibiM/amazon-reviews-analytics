@@ -1,0 +1,29 @@
+{
+  "scope": "Only local absolute executable/source paths in recorded receipts and test log are anonymized. Scientific values and environment version remain unchanged. verification.json evaluation_sha256 refers to the original unredacted evaluation receipt. Raw freeze, training identity, predictions, trial files and metric tables are unchanged.",
+  "files": {
+    "evaluation/results/evaluation_receipt.json": {
+      "original_sha256": "6de530f3775eb55b437a3125a01b25ce62391d69b2eb5c7cbc9f51860df084de",
+      "published_sha256": "3605d1087bfab0db1b3834fa07606f0b4a03cfce1fcb8df1b334c2a8f6b6b920"
+    },
+    "evaluation/results/replay_receipt.json": {
+      "original_sha256": "44d902cad9ed1ab709e5dd8cee823861aac126cf206278e3cc7955e5c8807f2c",
+      "published_sha256": "a54a8c41f5f36f374914875a6039fb7ca4b428c1171ae4facbafb51d36894270"
+    },
+    "evaluation/results/verification.json": {
+      "original_sha256": "c3c6bfecfb688628f2463acbcd6f45dc0aecfff60505e30fe2991b5257912964",
+      "published_sha256": "6938f5af98a4be52ec05f8da31acc1edf82e97f71777c70c1ea59c8e459afea7"
+    },
+    "training/results/validation_replay.json": {
+      "original_sha256": "310d21311fb651a591a1248fd66b3e41bfada4c0c08a355a81c8bb1f598b6bb2",
+      "published_sha256": "3fd014aafb269d83b57d74aa440c66d2b496bb0f69f5be13d6c0892db18cbebf"
+    },
+    "audit/original_replay.json": {
+      "original_sha256": "82cff515224ff1f6d76c29bea81a33e4921d2be4114ad1f5525ffdcf4d129065",
+      "published_sha256": "6750ec3ed65a1c2e9418b345d54f767225add26555842448b92b34e39cf7fa38"
+    },
+    "audit/tests.txt": {
+      "original_sha256": "d54c6b4a734ecfb394e26dc03e8eb7661a4796cd891a34e900428baf492cda7d",
+      "published_sha256": "8a7d89bd26829be88eca1f6b0f7e329e8f5d8a89006d52e44178a9b2038cc77f"
+    }
+  }
+}

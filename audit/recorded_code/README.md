@@ -1,0 +1,1 @@
+These three files are archival byte-for-byte copies of the source identified by the original preparation receipt and training identity. They are not executable entry points. See ../layout_migration.json.
